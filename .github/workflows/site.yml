@@ -1,0 +1,62 @@
+name: Website
+
+on:
+  push:
+    branches: [main]
+    paths: [site/**, programs/**, programs.json, .github/workflows/site.yml]
+  pull_request:
+    paths: [site/**, .github/workflows/site.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.pages.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Is GitHub Pages turned on?
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != pull_request ] && url=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .html_url); then
+            origin=$(echo "$url" | cut -d/ -f1-3)
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+            echo "SITE_URL=$origin" >> "$GITHUB_ENV"
+            echo "BASE=/$(echo "$url" | cut -d/ -f4-)" >> "$GITHUB_ENV"
+          else
+            echo "::notice::Built but not published. Turn on Settings > Pages > Source: GitHub Actions to publish."
+          fi
+      - run: npm ci
+        working-directory: site
+      - run: npm run build
+        working-directory: site
+      - if: steps.pages.outputs.ready == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/dist
+  deploy:
+    needs: build
+    if: needs.build.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
