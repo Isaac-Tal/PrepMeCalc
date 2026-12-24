@@ -61,13 +61,13 @@ Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 by
 | Algebra and its launcher | 1 of 15 | 1,879 bytes |
 | Coordinate Geometry and its launcher | 0 of 10 | 0 bytes |
 | Geometry and its launcher | 0 of 13 | 0 bytes |
-| Trigonometry and its launcher | 0 of 7 | 0 bytes |
+| Trigonometry and its launcher | 7 of 7 | 6,763 bytes |
 | Statistics and its launcher | 0 of 9 | 0 bytes |
 | Probability and its launcher | 0 of 5 | 0 bytes |
 | Percentages, Rates & Financial Math and its launcher | 0 of 12 | 0 bytes |
 | Sequences & Number Theory and its launcher | 0 of 9 | 0 bytes |
 | Advanced Mathematics and its launcher | 0 of 10 | 0 bytes |
-| **Everything, with PREPME** | **1 of 90** | **1,958 bytes** |
+| **Everything, with PREPME** | **8 of 90** | **8,753 bytes** |
 <!-- memory:end -->
 
 ## Program directory
@@ -140,13 +140,13 @@ Trigonometric functions, triangle laws, radians and graphs.
 
 | Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
 |---|---|---|---|---|---|---|
-| Trigonometry Toolkit | All six trigonometric functions | `TRIGFUNC` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Inverse Trigonometry | Find missing angles | `INVTRIG` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Law of Sines | Law of sines, including ambiguous SSA cases | `LAWSINES` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Law of Cosines | SAS and SSS triangles | `LAWCOS` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Degree & Radian Converter | Degrees, radians and multiples of π | `DEGRAD` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Unit Circle Calculator | Coordinates and trigonometric values on the unit circle | `UNITCIRC` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Trig Graph Analyzer | Amplitude, period, phase shift and vertical shift | `TRIGWAVE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Trigonometry Toolkit | All six trigonometric functions | `TRIGFUNC` | CE, 84 Plus | [TRIGFUNC.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/trigonometry/TRIGFUNC.8xp) | [Source](src/trigonometry/TRIGFUNC.bas) | Mathematically Verified |
+| Inverse Trigonometry | Find missing angles | `INVTRIG` | CE, 84 Plus | [INVTRIG.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/trigonometry/INVTRIG.8xp) | [Source](src/trigonometry/INVTRIG.bas) | Mathematically Verified |
+| Law of Sines | Law of sines, including ambiguous SSA cases | `LAWSINES` | CE, 84 Plus | [LAWSINES.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/trigonometry/LAWSINES.8xp) | [Source](src/trigonometry/LAWSINES.bas) | Mathematically Verified |
+| Law of Cosines | SAS and SSS triangles | `LAWCOS` | CE, 84 Plus | [LAWCOS.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/trigonometry/LAWCOS.8xp) | [Source](src/trigonometry/LAWCOS.bas) | Mathematically Verified |
+| Degree & Radian Converter | Degrees, radians and multiples of π | `DEGRAD` | CE, 84 Plus | [DEGRAD.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/trigonometry/DEGRAD.8xp) | [Source](src/trigonometry/DEGRAD.bas) | Mathematically Verified |
+| Unit Circle Calculator | Coordinates and trigonometric values on the unit circle | `UNITCIRC` | CE, 84 Plus | [UNITCIRC.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/trigonometry/UNITCIRC.8xp) | [Source](src/trigonometry/UNITCIRC.bas) | Mathematically Verified |
+| Trig Graph Analyzer | Amplitude, period, phase shift and vertical shift | `TRIGWAVE` | CE, 84 Plus | [TRIGWAVE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/trigonometry/TRIGWAVE.8xp) | [Source](src/trigonometry/TRIGWAVE.bas) | Mathematically Verified |
 
 ### Statistics
 
@@ -237,7 +237,7 @@ Menus that run the other programs.
 | Algebra Launcher | Menu for Algebra | `ALGEBRA` | CE, 84 Plus | [ALGEBRA.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/ALGEBRA.8xp) | [Source](src/launchers/ALGEBRA.bas) | Mathematically Verified |
 | Coordinate Geometry Launcher | Menu for Coordinate Geometry | `COORD` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Geometry Launcher | Menu for Geometry | `GEOMETRY` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Trigonometry Launcher | Menu for Trigonometry | `TRIG` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Trigonometry Launcher | Menu for Trigonometry | `TRIG` | CE, 84 Plus | [TRIG.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/TRIG.8xp) | [Source](src/launchers/TRIG.bas) | Mathematically Verified |
 | Statistics Launcher | Menu for Statistics | `STATS` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Probability Launcher | Menu for Probability | `PROB` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Percentages, Rates & Financial Math Launcher | Menu for Percentages, Rates & Financial Math | `RATES` | CE, 84 Plus | Not yet | Not yet | Planned |

@@ -7,5 +7,13 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | Program | Overwrites |
 |---|---|
 | `QUAD` | A, B, C, D, G, H, I, J, K, L, M, N, P, Q, R, S, Str6, Str7, Str8, Str9, T, X, Y, ʟPM |
+| `TRIGFUNC` | C, D, J, M, N, S, Str6, Str7, Str8, T, X |
+| `INVTRIG` | F, P, Str6, T, X, Y, Z |
+| `LAWSINES` | A, B, C, D, E, F, I, K, N, S, ʟPM |
+| `LAWCOS` | A, B, C, D, E, F, S, T, ʟPM |
+| `DEGRAD` | D, K, R, X |
+| `UNITCIRC` | C, D, J, M, R, S, Str6, Str7, T, W, X |
+| `TRIGWAVE` | A, B, C, D, F, G, H, P, T, W, ʟPM |
 | `ALGEBRA` | Nothing itself; the programs it runs do |
+| `TRIG` | Nothing itself; the programs it runs do |
 | `PREPME` | Nothing itself; the programs it runs do |
