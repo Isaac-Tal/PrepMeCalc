@@ -1,0 +1,30 @@
+"""Intersection Finder. Expected values were worked out by hand or with the formulas shown, not copied from the program."""
+from ti.harness import Case
+
+CASES = [
+    Case("slope-intercept", ["Y=MX+B", 2, -1, -1, 5], {"X=": 2, "Y=": 3}, ["LINES MEET AT"], ["EXACT", "PERPENDICULAR"]),
+    Case("fraction answer", ["Y=MX+B", 3, 1, -4, 2], {"X=": [1 / 7, "1/7"], "Y=": [10 / 7, "10/7"]}, ["EXACT POINT"]),
+    Case("fraction slopes", ["Y=MX+B", "2/3", 1, "-1/2", 8], {"X=": 6, "Y=": 5}, hides=["EXACT"]),
+    Case("standard form", ["AX+BY=C", 2, 3, 12, 1, -1, 1], {"X=": 3, "Y=": 2}),
+    Case("standard form, fraction answer", ["AX+BY=C", 3, 5, 7, 2, -7, 4], {"X=": [69 / 31, "69/31"], "Y=": [2 / 31, "2/31"]}),
+    Case("perpendicular", ["Y=MX+B", 2, 0, -0.5, 5], {"X=": 2, "Y=": 4}, ["PERPENDICULAR"]),
+    Case("one whole coordinate", ["AX+BY=C", 1, 0, 2, 1, 2, 5], {"X=": [2, 2], "Y=": [1.5, "3/2"]}),
+    Case("vertical and horizontal", ["AX+BY=C", 1, 0, -4, 0, 2, 3], {"X=": [-4, -4], "Y=": [1.5, "3/2"]}, ["PERPENDICULAR"],
+         kind="edge"),
+    Case("meet at the origin", ["Y=MX+B", 5, 0, -3, 0], {"X=": 0, "Y=": 0}, kind="edge"),
+    Case("parallel", ["Y=MX+B", 2, 1, 2, 5], shows=["NO SOLUTION", "PARALLEL LINES"], hides=["INFINITELY"], kind="edge"),
+    Case("parallel in standard form", ["AX+BY=C", 1, 2, 3, 2, 4, 7], shows=["NO SOLUTION"], kind="edge"),
+    Case("same line", ["AX+BY=C", 1, -2, 3, -3, 6, -9], shows=["INFINITELY MANY", "SOLUTIONS", "SAME LINE"],
+         hides=["NO SOLUTION"], kind="edge"),
+    Case("same line with thirds", ["AX+BY=C", "1/3", "2/3", "1/7", 7, 14, 3], shows=["INFINITELY MANY"], kind="edge"),
+    Case("same line without whole numbers", ["AX+BY=C", 1.2345678, 2.3456789, 3.4567891, 2.4691356, 4.6913578, 6.9135782],
+         shows=["INFINITELY MANY"], kind="edge"),
+    Case("nearly parallel", ["Y=MX+B", 1, 0, 1.00001, -1], {"X=": 100000, "Y=": 100000}, kind="edge", tol=1e-8),
+    Case("denominator over 9999", ["AX+BY=C", 101, 103, 1, 107, -109, 3], {"X=": 209 / 11015, "Y=": -98 / 11015}, kind="edge"),
+    Case("not a line", ["AX+BY=C", 0, 0, 2, 1, 1, 1], shows=["NOT A LINE"], kind="invalid"),
+    Case("second one is not a line", ["AX+BY=C", 1, 1, 1, 0, 0, 0], shows=["NOT A LINE"], kind="invalid"),
+    Case("complex number refused", ["Y=MX+B", 1, "𝑖", 2, 3], shows=["USE REAL NUMBERS"], kind="invalid"),
+    Case("huge number refused", ["Y=MX+B", "1ᴇ20", 1, 2, 3], shows=["NUMBERS ARE TOO"], kind="invalid"),
+    Case("tiny number refused", ["AX+BY=C", "1ᴇ⁻20", 0, 1, 0, 1, 1], shows=["NUMBERS ARE TOO"], kind="invalid"),
+    Case("run again", ["Y=MX+B", 1, 0, -1, 2, "AGAIN", "Y=MX+B", 1, 0, -1, 4, "MAIN MENU"], {"X=": [1, 2], "Y=": [1, 2]}),
+]

@@ -1,0 +1,31 @@
+"""Parallel & Perpendicular Lines. Expected values were worked out by hand or with the formulas shown, not copied from the program."""
+from ti.harness import Case
+
+CASES = [
+    Case("known slope", ["KNOWN SLOPE", 2, 3, 1], {"SLOPE=": [2, -0.5], "Y-INTERCEPT=": [-5, 2.5]},
+         ["PARALLEL", "PERPENDICULAR", "Y=2X-5", "2X-Y=5", "Y=-(1/2)X+5/2", "X+2Y=5"]),
+    Case("fraction slope", ["KNOWN SLOPE", "-3/4", 4, 0], {"SLOPE=": [-0.75, 4 / 3], "Y-INTERCEPT=": [3, -16 / 3]},
+         ["Y=-(3/4)X+3", "3X+4Y=12", "Y=(4/3)X-16/3", "4X-3Y=16"]),
+    Case("two points", ["2 POINTS", 0, 0, 3, 1, -1, 2], {"SLOPE=": [1 / 3, -3], "Y-INTERCEPT=": [7 / 3, -1]},
+         ["Y=(1/3)X+7/3", "X-3Y=-7", "Y=-3X-1", "3X+Y=-1"]),
+    Case("standard form", ["AX+BY=C", 5, -2, 2, 2], {"SLOPE=": [2.5, -0.4], "Y-INTERCEPT=": [-3, 2.8]},
+         ["Y=(5/2)X-3", "5X-2Y=6", "Y=-(2/5)X+14/5", "2X+5Y=14"]),
+    Case("through the origin", ["KNOWN SLOPE", 1, 0, 0], {"SLOPE=": [1, -1], "Y-INTERCEPT=": [0, 0]},
+         ["Y=X", "X-Y=0", "Y=-X", "X+Y=0"]),
+    Case("no exact form", ["KNOWN SLOPE", 1.23456789, 0, 1], {"SLOPE=": [1.23456789, -1 / 1.23456789], "Y-INTERCEPT=": [1, 1]},
+         kind="edge"),
+    Case("too long for the screen", ["KNOWN SLOPE", "-99999/97", 1030, 0], {"SLOPE=": [-99999 / 97, 97 / 99999]},
+         ["TOO LONG TO SHOW", "99999X+97Y=102998970"], kind="edge"),
+    Case("horizontal line", ["KNOWN SLOPE", 0, 3, 7], {"SLOPE=": 0, "Y-INTERCEPT=": 7, "X=": 3},
+         ["HORIZONTAL LINE", "SLOPE UNDEFINED", "VERTICAL LINE"], kind="edge"),
+    Case("vertical line", ["2 POINTS", 2, 1, 2, 9, -4, 6], {"SLOPE=": 0, "Y-INTERCEPT=": 6, "X=": -4},
+         ["HORIZONTAL LINE", "VERTICAL LINE"], kind="edge"),
+    Case("not a line", ["AX+BY=C", 0, 0], shows=["THIS IS NOT A"], kind="invalid"),
+    Case("same point twice", ["2 POINTS", 1, 1, 1, 1], shows=["THIS IS NOT A"], kind="invalid"),
+    Case("complex slope refused", ["KNOWN SLOPE", "𝑖"], shows=["USE REAL NUMBERS"], kind="invalid"),
+    Case("complex point refused", ["KNOWN SLOPE", 1, "𝑖", 0], shows=["USE REAL NUMBERS"], kind="invalid"),
+    Case("complex endpoint refused", ["2 POINTS", 0, 0, "𝑖", 0], shows=["USE REAL NUMBERS"], kind="invalid"),
+    Case("huge point refused", ["KNOWN SLOPE", 1, "1ᴇ90", 0], shows=["NUMBERS ARE TOO"], kind="invalid"),
+    Case("tiny slope refused", ["KNOWN SLOPE", "1ᴇ⁻90"], shows=["NUMBERS ARE TOO"], kind="invalid"),
+    Case("run again", ["KNOWN SLOPE", 2, 0, 0, "AGAIN", "AX+BY=C", 1, 1, 0, 0, "MAIN MENU"], {"SLOPE=": [2, -0.5, -1, 1]}),
+]

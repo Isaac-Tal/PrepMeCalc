@@ -59,7 +59,7 @@ Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 by
 | Set | Programs ready | Calculator memory |
 |---|---:|---:|
 | Algebra and its launcher | 1 of 15 | 1,879 bytes |
-| Coordinate Geometry and its launcher | 0 of 10 | 0 bytes |
+| Coordinate Geometry and its launcher | 10 of 10 | 12,668 bytes |
 | Geometry and its launcher | 0 of 13 | 0 bytes |
 | Trigonometry and its launcher | 0 of 7 | 0 bytes |
 | Statistics and its launcher | 0 of 9 | 0 bytes |
@@ -67,7 +67,7 @@ Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 by
 | Percentages, Rates & Financial Math and its launcher | 0 of 12 | 0 bytes |
 | Sequences & Number Theory and its launcher | 0 of 9 | 0 bytes |
 | Advanced Mathematics and its launcher | 0 of 10 | 0 bytes |
-| **Everything, with PREPME** | **1 of 90** | **1,958 bytes** |
+| **Everything, with PREPME** | **11 of 90** | **14,661 bytes** |
 <!-- memory:end -->
 
 ## Program directory
@@ -103,16 +103,16 @@ Points, lines, circles, parabolas and transformations on the plane.
 
 | Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
 |---|---|---|---|---|---|---|
-| Slope Calculator | Slope between two points | `SLOPE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Distance Calculator | Distance between coordinates | `DISTANCE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Midpoint Calculator | Midpoint and missing endpoints | `MIDPOINT` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Line Equation Solver | Point-slope, standard and slope-intercept forms | `LINEEQ` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Parallel & Perpendicular Lines | Slopes and equations of parallel and perpendicular lines | `PARAPERP` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Intersection Finder | Intersection of two lines | `INTERSCT` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Circle Equation Solver | Center, radius and standard form of a circle | `CIRCLEEQ` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Parabola Toolkit | Vertex, intercepts, focus and directrix | `PARABOLA` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Transformation Toolkit | Reflections, rotations, translations and dilations | `TRANSFRM` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Coordinate Area | Polygon area using the shoelace formula | `COORAREA` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Slope Calculator | Slope between two points | `SLOPE` | CE, 84 Plus | [SLOPE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/coordinate-geometry/SLOPE.8xp) | [Source](src/coordinate-geometry/SLOPE.bas) | Mathematically Verified |
+| Distance Calculator | Distance between coordinates | `DISTANCE` | CE, 84 Plus | [DISTANCE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/coordinate-geometry/DISTANCE.8xp) | [Source](src/coordinate-geometry/DISTANCE.bas) | Mathematically Verified |
+| Midpoint Calculator | Midpoint and missing endpoints | `MIDPOINT` | CE, 84 Plus | [MIDPOINT.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/coordinate-geometry/MIDPOINT.8xp) | [Source](src/coordinate-geometry/MIDPOINT.bas) | Mathematically Verified |
+| Line Equation Solver | Point-slope, standard and slope-intercept forms | `LINEEQ` | CE, 84 Plus | [LINEEQ.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/coordinate-geometry/LINEEQ.8xp) | [Source](src/coordinate-geometry/LINEEQ.bas) | Mathematically Verified |
+| Parallel & Perpendicular Lines | Slopes and equations of parallel and perpendicular lines | `PARAPERP` | CE, 84 Plus | [PARAPERP.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/coordinate-geometry/PARAPERP.8xp) | [Source](src/coordinate-geometry/PARAPERP.bas) | Mathematically Verified |
+| Intersection Finder | Intersection of two lines | `INTERSCT` | CE, 84 Plus | [INTERSCT.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/coordinate-geometry/INTERSCT.8xp) | [Source](src/coordinate-geometry/INTERSCT.bas) | Mathematically Verified |
+| Circle Equation Solver | Center, radius and standard form of a circle | `CIRCLEEQ` | CE, 84 Plus | [CIRCLEEQ.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/coordinate-geometry/CIRCLEEQ.8xp) | [Source](src/coordinate-geometry/CIRCLEEQ.bas) | Mathematically Verified |
+| Parabola Toolkit | Vertex, intercepts, focus and directrix | `PARABOLA` | CE, 84 Plus | [PARABOLA.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/coordinate-geometry/PARABOLA.8xp) | [Source](src/coordinate-geometry/PARABOLA.bas) | Mathematically Verified |
+| Transformation Toolkit | Reflections, rotations, translations and dilations | `TRANSFRM` | CE, 84 Plus | [TRANSFRM.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/coordinate-geometry/TRANSFRM.8xp) | [Source](src/coordinate-geometry/TRANSFRM.bas) | Mathematically Verified |
+| Coordinate Area | Polygon area using the shoelace formula | `COORAREA` | CE, 84 Plus | [COORAREA.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/coordinate-geometry/COORAREA.8xp) | [Source](src/coordinate-geometry/COORAREA.bas) | Mathematically Verified |
 
 ### Geometry
 
@@ -235,7 +235,7 @@ Menus that run the other programs.
 | Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
 |---|---|---|---|---|---|---|
 | Algebra Launcher | Menu for Algebra | `ALGEBRA` | CE, 84 Plus | [ALGEBRA.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/ALGEBRA.8xp) | [Source](src/launchers/ALGEBRA.bas) | Mathematically Verified |
-| Coordinate Geometry Launcher | Menu for Coordinate Geometry | `COORD` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Coordinate Geometry Launcher | Menu for Coordinate Geometry | `COORD` | CE, 84 Plus | [COORD.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/COORD.8xp) | [Source](src/launchers/COORD.bas) | Mathematically Verified |
 | Geometry Launcher | Menu for Geometry | `GEOMETRY` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Trigonometry Launcher | Menu for Trigonometry | `TRIG` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Statistics Launcher | Menu for Statistics | `STATS` | CE, 84 Plus | Not yet | Not yet | Planned |
