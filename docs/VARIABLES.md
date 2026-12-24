@@ -7,5 +7,18 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | Program | Overwrites |
 |---|---|
 | `QUAD` | A, B, C, D, G, H, I, J, K, L, M, N, P, Q, R, S, Str6, Str7, Str8, Str9, T, X, Y, ʟPM |
+| `PERCENT` | A, B, D, G, N, P, X, Z, ʟPM |
+| `PCTCHNG` | A, B, E, F, N, P, Z, ʟPM |
+| `GROWTH` | F, G, R, S, T, U, X, Z, ʟPM |
+| `SIMPLINT` | D, G, I, N, P, R, T, X, Z, ʟPM |
+| `COMPINT` | A, K, N, P, R, T, X, Z, ʟPM |
+| `HALFLIFE` | B, F, G, H, L, R, S, T, Z, ʟPM |
+| `DISTRATE` | A, B, D, G, N, R, S, T, X, Z, ʟPM |
+| `WORKRATE` | C, D, E, G, I, J, L, M, N, R, S, T, X, Z |
+| `MIXTURE` | A, D, E, G, I, M, N, P, Q, S, T, W, X, Z, ʟPM |
+| `UNITCONV` | A, C, F, I, N, Str6, T, X, Z, ʟPM |
+| `RATIO` | A, B, C, D, E, G, I, K, N, P, S, T, X, Z, ʟPM |
+| `DENSITY` | D, G, M, N, R, V, X, Z, ʟPM |
 | `ALGEBRA` | Nothing itself; the programs it runs do |
+| `RATES` | Nothing itself; the programs it runs do |
 | `PREPME` | Nothing itself; the programs it runs do |

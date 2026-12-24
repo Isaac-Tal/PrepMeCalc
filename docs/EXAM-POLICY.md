@@ -34,6 +34,9 @@ These solve equations, rewrite expressions, or produce equations. That may count
 | Intersection Finder | `INTERSCT` | Solves equations exactly or numerically |
 | Circle Equation Solver | `CIRCLEEQ` | Produces equations of lines or curves |
 | Parabola Toolkit | `PARABOLA` | Produces equations of lines or curves |
+| Exponential Growth & Decay | `GROWTH` | Solves equations exactly or numerically |
+| Compound Interest | `COMPINT` | Solves equations exactly or numerically |
+| Doubling & Half-Life | `HALFLIFE` | Solves equations exactly or numerically |
 | Binomial Theorem | `BINOMTHM` | Rewrites expressions in exact algebraic form |
 | Conic Sections | `CONICS` | Produces equations of lines or curves |
 | Newton's Method | `NEWTON` | Solves equations exactly or numerically |

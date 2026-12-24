@@ -3,9 +3,12 @@
 // Copyright (c) 2026 Isaac Tal. MIT License.
 
 Lbl P1
-Menu("PREPMECALC","ALGEBRA",01,"QUIT",ZZ)
+Menu("PREPMECALC","ALGEBRA",01,"PERCENT/RATES",02,"QUIT",ZZ)
 Lbl 01
 prgmALGEBRA
+Goto P1
+Lbl 02
+prgmRATES
 Goto P1
 
 Lbl ZZ
