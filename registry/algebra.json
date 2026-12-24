@@ -108,7 +108,7 @@
       "file": "LOGTOOL",
       "menu": "LOGARITHMS",
       "description": "Change of base and logarithmic calculations",
-      "exam_note": null,
+      "exam_note": "Solves equations exactly or numerically",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -118,7 +118,7 @@
       "file": "PROPOR",
       "menu": "PROPORTIONS",
       "description": "Solve missing values in proportions",
-      "exam_note": null,
+      "exam_note": "Solves equations exactly or numerically",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },

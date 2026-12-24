@@ -27,6 +27,8 @@ These solve equations, rewrite expressions, or produce equations. That may count
 | Absolute Value Solver | `ABSVAL` | Solves equations exactly or numerically |
 | Radical Simplifier | `RADICAL` | Rewrites expressions in exact algebraic form |
 | Exponent Solver | `EXPSOLVE` | Solves equations exactly or numerically |
+| Logarithm Toolkit | `LOGTOOL` | Solves equations exactly or numerically |
+| Proportion Solver | `PROPOR` | Solves equations exactly or numerically |
 | Polynomial Division | `POLYDIV` | Rewrites expressions in exact algebraic form |
 | Factoring Toolkit | `FACTOR` | Rewrites expressions in exact algebraic form |
 | Line Equation Solver | `LINEEQ` | Produces equations of lines or curves |

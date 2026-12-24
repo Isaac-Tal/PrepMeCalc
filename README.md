@@ -58,7 +58,7 @@ Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 by
 <!-- memory:start -->
 | Set | Programs ready | Calculator memory |
 |---|---:|---:|
-| Algebra and its launcher | 1 of 15 | 1,879 bytes |
+| Algebra and its launcher | 15 of 15 | 19,167 bytes |
 | Coordinate Geometry and its launcher | 10 of 10 | 12,668 bytes |
 | Geometry and its launcher | 13 of 13 | 15,204 bytes |
 | Trigonometry and its launcher | 7 of 7 | 6,763 bytes |
@@ -67,7 +67,7 @@ Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 by
 | Percentages, Rates & Financial Math and its launcher | 12 of 12 | 14,266 bytes |
 | Sequences & Number Theory and its launcher | 9 of 9 | 11,046 bytes |
 | Advanced Mathematics and its launcher | 10 of 10 | 12,471 bytes |
-| **Everything, with PREPME** | **76 of 90** | **91,640 bytes** |
+| **Everything, with PREPME** | **90 of 90** | **108,928 bytes** |
 <!-- memory:end -->
 
 ## Program directory
@@ -82,20 +82,20 @@ Equations, inequalities, fractions, radicals, exponents and polynomials.
 | Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
 |---|---|---|---|---|---|---|
 | Quadratic Solver | Real and complex roots, vertex, discriminant and axis of symmetry | `QUAD` | CE, 84 Plus | [QUAD.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/QUAD.8xp) | [Source](src/algebra/QUAD.bas) | Mathematically Verified |
-| Polynomial Solver | Numerical roots of higher-degree polynomials | `POLYROOT` | CE, 84 Plus | Not yet | Not yet | Planned |
-| System of Equations | 2×2 and 3×3 linear systems | `LINSYS` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Linear Equation Solver | Solve for unknown variables in linear equations | `LINSOLVE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Inequality Solver | Linear and quadratic inequalities | `INEQUAL` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Absolute Value Solver | Absolute value equations and inequalities | `ABSVAL` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Radical Simplifier | Simplify square roots into reduced radical form | `RADICAL` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Fraction Toolkit | Simplification, conversion and arithmetic with fractions | `FRACTION` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Exponent Solver | Solve numerical exponential equations | `EXPSOLVE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Logarithm Toolkit | Change of base and logarithmic calculations | `LOGTOOL` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Proportion Solver | Solve missing values in proportions | `PROPOR` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Function Evaluator | Function evaluation and composition | `FUNCEVAL` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Polynomial Division | Synthetic division and remainder | `POLYDIV` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Factoring Toolkit | Integer factors and quadratic factorization | `FACTOR` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Complex Numbers | Arithmetic, magnitude and conjugates | `COMPLEX` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Polynomial Solver | Numerical roots of higher-degree polynomials | `POLYROOT` | CE, 84 Plus | [POLYROOT.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/POLYROOT.8xp) | [Source](src/algebra/POLYROOT.bas) | Mathematically Verified |
+| System of Equations | 2×2 and 3×3 linear systems | `LINSYS` | CE, 84 Plus | [LINSYS.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/LINSYS.8xp) | [Source](src/algebra/LINSYS.bas) | Mathematically Verified |
+| Linear Equation Solver | Solve for unknown variables in linear equations | `LINSOLVE` | CE, 84 Plus | [LINSOLVE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/LINSOLVE.8xp) | [Source](src/algebra/LINSOLVE.bas) | Mathematically Verified |
+| Inequality Solver | Linear and quadratic inequalities | `INEQUAL` | CE, 84 Plus | [INEQUAL.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/INEQUAL.8xp) | [Source](src/algebra/INEQUAL.bas) | Mathematically Verified |
+| Absolute Value Solver | Absolute value equations and inequalities | `ABSVAL` | CE, 84 Plus | [ABSVAL.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/ABSVAL.8xp) | [Source](src/algebra/ABSVAL.bas) | Mathematically Verified |
+| Radical Simplifier | Simplify square roots into reduced radical form | `RADICAL` | CE, 84 Plus | [RADICAL.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/RADICAL.8xp) | [Source](src/algebra/RADICAL.bas) | Mathematically Verified |
+| Fraction Toolkit | Simplification, conversion and arithmetic with fractions | `FRACTION` | CE, 84 Plus | [FRACTION.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/FRACTION.8xp) | [Source](src/algebra/FRACTION.bas) | Mathematically Verified |
+| Exponent Solver | Solve numerical exponential equations | `EXPSOLVE` | CE, 84 Plus | [EXPSOLVE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/EXPSOLVE.8xp) | [Source](src/algebra/EXPSOLVE.bas) | Mathematically Verified |
+| Logarithm Toolkit | Change of base and logarithmic calculations | `LOGTOOL` | CE, 84 Plus | [LOGTOOL.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/LOGTOOL.8xp) | [Source](src/algebra/LOGTOOL.bas) | Mathematically Verified |
+| Proportion Solver | Solve missing values in proportions | `PROPOR` | CE, 84 Plus | [PROPOR.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/PROPOR.8xp) | [Source](src/algebra/PROPOR.bas) | Mathematically Verified |
+| Function Evaluator | Function evaluation and composition | `FUNCEVAL` | CE, 84 Plus | [FUNCEVAL.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/FUNCEVAL.8xp) | [Source](src/algebra/FUNCEVAL.bas) | Mathematically Verified |
+| Polynomial Division | Synthetic division and remainder | `POLYDIV` | CE, 84 Plus | [POLYDIV.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/POLYDIV.8xp) | [Source](src/algebra/POLYDIV.bas) | Mathematically Verified |
+| Factoring Toolkit | Integer factors and quadratic factorization | `FACTOR` | CE, 84 Plus | [FACTOR.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/FACTOR.8xp) | [Source](src/algebra/FACTOR.bas) | Mathematically Verified |
+| Complex Numbers | Arithmetic, magnitude and conjugates | `COMPLEX` | CE, 84 Plus | [COMPLEX.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/COMPLEX.8xp) | [Source](src/algebra/COMPLEX.bas) | Mathematically Verified |
 
 ### Coordinate Geometry
 

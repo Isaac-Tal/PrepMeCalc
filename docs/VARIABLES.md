@@ -7,6 +7,20 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | Program | Overwrites |
 |---|---|
 | `QUAD` | A, B, C, D, G, H, I, J, K, L, M, N, P, Q, R, S, Str6, Str7, Str8, Str9, T, X, Y, ʟPM |
+| `POLYROOT` | C, D, E, G, I, J, K, M, N, P, Q, S, T, W, ʟPMC, ʟPMD, ʟPMK, ʟPMM, ʟPMR, ʟPMX, ʟPMY |
+| `LINSYS` | A, B, C, D, G, H, I, J, K, N, P, Q, R, T, X, Y, Z, [I], [J], ʟPM |
+| `LINSOLVE` | A, B, C, D, K, P, Q, S, T, X, Y |
+| `INEQUAL` | A, B, C, D, J, K, P, Q, T, X, Y |
+| `ABSVAL` | A, B, C, D, K, M, P, Q, S, T, X, Y, ʟPM |
+| `RADICAL` | A, B, G, I, J, K, L, N, P, Q, S, Str6, Str7, Str8, T, X, ʟPM |
+| `FRACTION` | A, B, C, D, F, G, H, I, K, L, N, P, Q, R, Str6, Str7, Str8, Str9, T, X, ʟPM |
+| `EXPSOLVE` | A, B, C, D, E, F, I, P, Q, S, T, X |
+| `LOGTOOL` | B, M, N, P, Q, T, X, Y |
+| `PROPOR` | A, B, C, D, K, P, Q, R, X |
+| `FUNCEVAL` | A, B, C, I, K, S, Str0, Str9, X |
+| `POLYDIV` | C, D, E, F, I, J, K, L, M, N, R, T, ʟPMA, ʟPMB, ʟPMS |
+| `FACTOR` | A, B, C, D, G, H, I, J, K, L, N, Str6, Str7, T, U, V |
+| `COMPLEX` | I, J, K, N, R, W, X, Z |
 | `SLOPE` | A, B, C, D, J, K, R, S, ʟPM |
 | `DISTANCE` | A, B, C, D, E, G, I, J, K, L, N, S, Str6, Str7, T, ʟPM |
 | `MIDPOINT` | A, B, C, D, T, X, Y, ʟPM |
