@@ -20,7 +20,7 @@ from decimal import (ROUND_FLOOR, ROUND_HALF_UP, Context, Decimal, DivisionByZer
                      InvalidOperation, Overflow)
 from fractions import Fraction
 
-from .compiler import statements, to_tokens, token_names
+from .compiler import STAT_VARS, statements, to_tokens, token_names
 
 CTX = Context(prec=14, rounding=ROUND_HALF_UP, Emin=-99, Emax=99, capitals=1,
               traps=[Overflow, DivisionByZero, InvalidOperation])
@@ -1156,8 +1156,6 @@ FUNCS = {
 # Functions whose first argument is re-evaluated with a changing variable.
 LAZY = {"seq(", "nDeriv(", "fnInt(", "solve("}
 POSTFIX = {"²", "³", "⁻¹", "!", "°", "ʳ", "ᵀ"}
-STAT_VARS = {"[n]", "x̄", "ȳ", "Σx", "Σx²", "Σy", "Σy²", "Σxy", "Sx", "Sy", "σx", "σy", "minX", "maxX",
-             "Med", "Q₁", "Q₃", "[a]", "[b]", "[r]", "r²"}
 
 
 def postfix(tok):

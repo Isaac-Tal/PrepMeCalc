@@ -21,6 +21,7 @@ If the interpreter reports an unsupported token, add it to `scripts/ti/interp.py
 - Type tokens as the calculator shows them: `→ ≤ ≥ ≠ √( ² ³ ⁻¹ π θ ʟ ᴇ 𝑖 ►Frac sin⁻¹( 𝑒^(`.
 - `⁻` is the negative sign and `-` is subtraction. `⁻3` and `5-3` are right; `-3` is an error on the calculator. ✔
 - `!=`, `>=` and `<=` turn into `≠`, `≥` and `≤`, even inside text, so a label such as `"N!="` would show `N≠`. Write `"N! ="`. ✔
+- Some algebra is spelled like the calculator's own variables: `R²`, `PV`, `FV`, `PMT`, `P/Y`, `C/Y`, `I%`. Write `RR`, `VP`, `C/(Y)` and so on. ✔ `Q²`, `S²` and the other letters are safe.
 - Statistics results are written `[a] [b] [r] [n] x̄ Sx σx Σx Med Q₁ Q₃`.
 - Use only tokens that the TI-84 Plus also has, when you can. `toString(`, `piecewise(`, `Wait`, and colors are CE-only, and using one marks the program "CE only".
 

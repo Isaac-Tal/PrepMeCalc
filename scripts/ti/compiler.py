@@ -39,6 +39,12 @@ BANNED = {
 }
 
 
+# Names on the calculator's statistics and finance menus that programs here may read. Everything else
+# with the same two token prefixes (R², PV, C/Y, ...) looks like ordinary algebra but is not.
+STAT_VARS = {"[n]", "x̄", "ȳ", "Σx", "Σx²", "Σy", "Σy²", "Σxy", "Sx", "Sy", "σx", "σy", "minX", "maxX",
+             "Med", "Q₁", "Q₃", "[a]", "[b]", "[r]", "r²"}
+
+
 class CompileError(Exception):
     """Raised with every problem found, one per line."""
 
@@ -200,6 +206,11 @@ def lint(name: str, lines: list[tuple[int, str]]) -> tuple[list[str], set[str], 
         except ValueError as err:
             bad(number, f"not valid TI-BASIC: {err}")
             continue
+        raw = token_list(to_tokens(text))
+        for i, tok in _outside_strings(tokens):
+            if raw[i].bits[0] in (0x62, 0x63) and tok not in STAT_VARS:
+                bad(number, f"{tok} compiles to one of the calculator's own variables, not to algebra; "
+                            f"write RR for R squared, C/(Y) for C divided by Y, VP for P times V")
         for stmt in statements(tokens):
             if not stmt:
                 continue
