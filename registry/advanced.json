@@ -18,7 +18,7 @@
       "file": "MATRIX",
       "menu": "MATRICES",
       "description": "Multiplication, determinants, inverses and RREF",
-      "exam_note": null,
+      "exam_note": "Row reduction can solve systems of equations",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },

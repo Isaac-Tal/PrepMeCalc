@@ -72,6 +72,16 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | `DIVISORS` | I, K, M, N, P, ʟPMC, ʟPMD, ʟPMT |
 | `REMAINDR` | A, B, K, P, Q, R |
 | `SCINOT` | A, B, C, D, E, L, M, O, S, Str6, Str7, X, ʟPM |
+| `MATRIX` | C, D, F, I, J, K, M, N, O, P, Q, R, S, T, X, Z, [H], [I], [J], ʟPM |
+| `VECTOR` | A, B, C, D, K, L, M, N, P, Q, T, ʟPMU, ʟPMV, ʟPMW |
+| `POLAR` | A, M, R, T, U, X, Y |
+| `BINOMTHM` | A, B, C, E, J, K, N, P, Q, Str8, T, W, ʟPM |
+| `DERIV` | A, D, H, I, P, Q, S, Str0, T, X, Y, ʟPM, ʟPMS |
+| `INTEGRAL` | A, B, E, G, H, I, J, L, M, N, S, Str0, X, Y, ʟPMW, ʟPMX |
+| `LIMITS` | A, C, D, G, H, I, J, K, L, M, P, Q, S, Str0, Str9, T, U, V, X, Y, ʟPM |
+| `RIEMANN` | A, B, H, K, M, N, P, Q, S, Str0, T, X, Y |
+| `CONICS` | A, C, D, E, F, G, H, I, K, L, N, P, Q, T, U, V, W, ʟPM |
+| `NEWTON` | A, D, E, H, N, P, S, Str0, X, Y, ʟPM |
 | `ALGEBRA` | Nothing itself; the programs it runs do |
 | `COORD` | Nothing itself; the programs it runs do |
 | `GEOMETRY` | Nothing itself; the programs it runs do |
@@ -80,4 +90,5 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | `PROB` | Nothing itself; the programs it runs do |
 | `RATES` | Nothing itself; the programs it runs do |
 | `SEQUENCE` | Nothing itself; the programs it runs do |
+| `ADVANCED` | Nothing itself; the programs it runs do |
 | `PREPME` | Nothing itself; the programs it runs do |

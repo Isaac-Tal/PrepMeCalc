@@ -66,8 +66,8 @@ Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 by
 | Probability and its launcher | 5 of 5 | 6,660 bytes |
 | Percentages, Rates & Financial Math and its launcher | 12 of 12 | 14,266 bytes |
 | Sequences & Number Theory and its launcher | 9 of 9 | 11,046 bytes |
-| Advanced Mathematics and its launcher | 0 of 10 | 0 bytes |
-| **Everything, with PREPME** | **66 of 90** | **79,132 bytes** |
+| Advanced Mathematics and its launcher | 10 of 10 | 12,471 bytes |
+| **Everything, with PREPME** | **76 of 90** | **91,640 bytes** |
 <!-- memory:end -->
 
 ## Program directory
@@ -217,16 +217,16 @@ Matrices, vectors, polar coordinates, calculus and conics.
 
 | Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
 |---|---|---|---|---|---|---|
-| Matrix Toolkit | Multiplication, determinants, inverses and RREF | `MATRIX` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Vector Toolkit | Magnitude, direction, dot product and angle | `VECTOR` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Polar Coordinates | Rectangular and polar conversion | `POLAR` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Binomial Theorem | Expansion coefficients and individual terms | `BINOMTHM` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Numerical Derivatives | Derivative approximations at a point | `DERIV` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Numerical Integration | Definite integral approximations | `INTEGRAL` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Limits | Numerical left- and right-hand estimates | `LIMITS` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Riemann Sums | Left, right, midpoint and trapezoidal approximations | `RIEMANN` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Conic Sections | Ellipse, hyperbola, parabola and circle properties | `CONICS` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Newton's Method | Numerical root approximations | `NEWTON` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Matrix Toolkit | Multiplication, determinants, inverses and RREF | `MATRIX` | CE, 84 Plus | [MATRIX.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/advanced/MATRIX.8xp) | [Source](src/advanced/MATRIX.bas) | Mathematically Verified |
+| Vector Toolkit | Magnitude, direction, dot product and angle | `VECTOR` | CE, 84 Plus | [VECTOR.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/advanced/VECTOR.8xp) | [Source](src/advanced/VECTOR.bas) | Mathematically Verified |
+| Polar Coordinates | Rectangular and polar conversion | `POLAR` | CE, 84 Plus | [POLAR.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/advanced/POLAR.8xp) | [Source](src/advanced/POLAR.bas) | Mathematically Verified |
+| Binomial Theorem | Expansion coefficients and individual terms | `BINOMTHM` | CE, 84 Plus | [BINOMTHM.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/advanced/BINOMTHM.8xp) | [Source](src/advanced/BINOMTHM.bas) | Mathematically Verified |
+| Numerical Derivatives | Derivative approximations at a point | `DERIV` | CE, 84 Plus | [DERIV.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/advanced/DERIV.8xp) | [Source](src/advanced/DERIV.bas) | Mathematically Verified |
+| Numerical Integration | Definite integral approximations | `INTEGRAL` | CE, 84 Plus | [INTEGRAL.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/advanced/INTEGRAL.8xp) | [Source](src/advanced/INTEGRAL.bas) | Mathematically Verified |
+| Limits | Numerical left- and right-hand estimates | `LIMITS` | CE, 84 Plus | [LIMITS.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/advanced/LIMITS.8xp) | [Source](src/advanced/LIMITS.bas) | Mathematically Verified |
+| Riemann Sums | Left, right, midpoint and trapezoidal approximations | `RIEMANN` | CE, 84 Plus | [RIEMANN.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/advanced/RIEMANN.8xp) | [Source](src/advanced/RIEMANN.bas) | Mathematically Verified |
+| Conic Sections | Ellipse, hyperbola, parabola and circle properties | `CONICS` | CE, 84 Plus | [CONICS.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/advanced/CONICS.8xp) | [Source](src/advanced/CONICS.bas) | Mathematically Verified |
+| Newton's Method | Numerical root approximations | `NEWTON` | CE, 84 Plus | [NEWTON.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/advanced/NEWTON.8xp) | [Source](src/advanced/NEWTON.bas) | Mathematically Verified |
 
 ### Launchers
 
@@ -242,7 +242,7 @@ Menus that run the other programs.
 | Probability Launcher | Menu for Probability | `PROB` | CE, 84 Plus | [PROB.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/PROB.8xp) | [Source](src/launchers/PROB.bas) | Mathematically Verified |
 | Percentages, Rates & Financial Math Launcher | Menu for Percentages, Rates & Financial Math | `RATES` | CE, 84 Plus | [RATES.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/RATES.8xp) | [Source](src/launchers/RATES.bas) | Mathematically Verified |
 | Sequences & Number Theory Launcher | Menu for Sequences & Number Theory | `SEQUENCE` | CE, 84 Plus | [SEQUENCE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/SEQUENCE.8xp) | [Source](src/launchers/SEQUENCE.bas) | Mathematically Verified |
-| Advanced Mathematics Launcher | Menu for Advanced Mathematics | `ADVANCED` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Advanced Mathematics Launcher | Menu for Advanced Mathematics | `ADVANCED` | CE, 84 Plus | [ADVANCED.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/ADVANCED.8xp) | [Source](src/launchers/ADVANCED.bas) | Mathematically Verified |
 | PrepMeCalc Master Launcher | Menu for every installed category | `PREPME` | CE, 84 Plus | [PREPME.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/PREPME.8xp) | [Source](src/launchers/PREPME.bas) | Mathematically Verified |
 <!-- directory:end -->
 

@@ -46,6 +46,7 @@ These solve equations, rewrite expressions, or produce equations. That may count
 | Geometric Sequences | `GEOSEQ` | Solves equations exactly or numerically |
 | Arithmetic Series | `ARITHSER` | Solves equations exactly or numerically |
 | Geometric Series | `GEOSER` | Solves equations exactly or numerically |
+| Matrix Toolkit | `MATRIX` | Row reduction can solve systems of equations |
 | Binomial Theorem | `BINOMTHM` | Rewrites expressions in exact algebraic form |
 | Conic Sections | `CONICS` | Produces equations of lines or curves |
 | Newton's Method | `NEWTON` | Solves equations exactly or numerically |

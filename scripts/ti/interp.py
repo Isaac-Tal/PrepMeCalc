@@ -181,6 +181,16 @@ def compare(a, b, digits):
     return ctx.plus(a) - ctx.plus(b)
 
 
+def to_frac(value):
+    """What ►Frac does to one number: a fraction if a simple one fits, else the number itself."""
+    if isinstance(value, Decimal) and value != value.to_integral_value():
+        f = Fraction(value).limit_denominator(9999)
+        if fix(WIDE.divide(D(f.numerator), D(f.denominator))) == value or \
+                abs(Fraction(value) - f) <= abs(f) * Fraction(1, 10 ** 12):
+            return Frac(f)
+    return value
+
+
 def show(x) -> str:
     """Format a value as the home screen does in Normal Float mode, using ASCII '-' and 'E'."""
     if isinstance(x, Str):
@@ -451,11 +461,7 @@ class Machine:
     def display(self, arg):
         if arg and arg[-1] == "►Frac":
             value = self.eval(arg[:-1])
-            if isinstance(value, Decimal) and value != value.to_integral_value():
-                f = Fraction(value).limit_denominator(9999)
-                if fix(WIDE.divide(D(f.numerator), D(f.denominator))) == value or \
-                        abs(Fraction(value) - f) <= abs(f) * Fraction(1, 10 ** 12):
-                    value = Frac(f)
+            value = Matrix([[to_frac(v) for v in r] for r in value]) if isinstance(value, Matrix) else to_frac(value)
         else:
             value = self.eval(arg)
         self.out(show(value), value)
@@ -463,7 +469,8 @@ class Machine:
     def read(self, target, text):
         key = "".join(target)
         if key.startswith("Str"):
-            tokens = token_names(to_tokens(f'"{text}"')[1:-1])
+            # Outside quotes, so "sin(X)" becomes the function that the SIN key types, not three letters.
+            tokens = token_names(to_tokens(text))
             self.strings[key] = Str(tuple(tokens))
             return
         # A person types ⁻ where a test writes -3, so accept both.
@@ -1033,6 +1040,25 @@ def reduce_rows(x, full=True):
     return Matrix(a), factor, row
 
 
+def row_op(name):
+    """*row(value,m,r)  row+(m,r,s)  *row+(value,m,r,s)  rowSwap(m,r,s): change a copy of the matrix."""
+    def run(m, *args):
+        k, args = (real(args[0]), args[1:]) if name[0] == "*" else (ONE, args)
+        if not isinstance(args[0], Matrix):
+            raise TIError("DATA TYPE")
+        a, rows = Matrix([list(r) for r in args[0]]), [integer(r) - 1 for r in args[1:]]
+        if any(not 0 <= r < len(a) for r in rows):
+            raise TIError("INVALID DIM")
+        if name == "*row(":
+            a[rows[0]] = [mul(k, v) for v in a[rows[0]]]
+        elif name == "rowSwap(":
+            a[rows[0]], a[rows[1]] = a[rows[1]], a[rows[0]]
+        else:
+            a[rows[1]] = [add(mul(k, v), w) for v, w in zip(a[rows[0]], a[rows[1]])]
+        return a
+    return run
+
+
 def det(m, x):
     _, factor, rank = reduce_rows(square(x))
     return factor if rank == len(x) else ZERO
@@ -1147,6 +1173,7 @@ FUNCS = {
     "angle(": lambda m, a: each(lambda x: unrad(m, math.atan2(*reversed([float(v) for v in parts(x)]))), a),
     "det(": det, "identity(": lambda m, n: identity(integer(n)),
     "rref(": lambda m, x: reduce_rows(x)[0], "ref(": lambda m, x: reduce_rows(x, False)[0],
+    **{name: row_op(name) for name in ("*row(", "row+(", "*row+(", "rowSwap(")},
     "normalcdf(": normalcdf, "invNorm(": inv_norm,
     "normalpdf(": lambda m, x, mu=ZERO, s=ONE: from_float(
         math.exp(-float((x - mu) / s) ** 2 / 2) / float(s) / math.sqrt(2 * math.pi)),
