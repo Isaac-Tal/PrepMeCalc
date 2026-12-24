@@ -48,7 +48,7 @@
       "file": "WTDAVG",
       "menu": "WEIGHTED AVG",
       "description": "Weighted means and missing values",
-      "exam_note": null,
+      "exam_note": "Solves for a missing value or weight",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -58,7 +58,7 @@
       "file": "LINREG",
       "menu": "LINEAR REG",
       "description": "Line of best fit, correlation and predictions",
-      "exam_note": null,
+      "exam_note": "Produces a regression equation and solves it for predictions",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -68,7 +68,7 @@
       "file": "EXPREG",
       "menu": "EXPONENT REG",
       "description": "Exponential models and predictions",
-      "exam_note": null,
+      "exam_note": "Produces a regression equation and solves it for predictions",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -88,7 +88,7 @@
       "file": "COMBMEAN",
       "menu": "COMBINED MEAN",
       "description": "Combine datasets using means and sample sizes",
-      "exam_note": null,
+      "exam_note": "Solves for the mean of a missing group",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },

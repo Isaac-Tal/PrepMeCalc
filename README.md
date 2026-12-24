@@ -62,12 +62,12 @@ Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 by
 | Coordinate Geometry and its launcher | 0 of 10 | 0 bytes |
 | Geometry and its launcher | 0 of 13 | 0 bytes |
 | Trigonometry and its launcher | 0 of 7 | 0 bytes |
-| Statistics and its launcher | 0 of 9 | 0 bytes |
+| Statistics and its launcher | 9 of 9 | 10,286 bytes |
 | Probability and its launcher | 0 of 5 | 0 bytes |
 | Percentages, Rates & Financial Math and its launcher | 0 of 12 | 0 bytes |
 | Sequences & Number Theory and its launcher | 0 of 9 | 0 bytes |
 | Advanced Mathematics and its launcher | 0 of 10 | 0 bytes |
-| **Everything, with PREPME** | **1 of 90** | **1,958 bytes** |
+| **Everything, with PREPME** | **10 of 90** | **12,275 bytes** |
 <!-- memory:end -->
 
 ## Program directory
@@ -154,15 +154,15 @@ Describing data, regression, z-scores and margin of error.
 
 | Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
 |---|---|---|---|---|---|---|
-| Descriptive Statistics | Mean, median, mode and range | `DESCSTAT` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Standard Deviation | Population and sample standard deviation and variance | `STDDEV` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Quartile Calculator | Quartiles, IQR and outlier detection | `QUARTILE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Weighted Average | Weighted means and missing values | `WTDAVG` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Linear Regression | Line of best fit, correlation and predictions | `LINREG` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Exponential Regression | Exponential models and predictions | `EXPREG` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Z-Score Calculator | Standardized scores and normal probabilities | `ZSCORE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Combined Mean | Combine datasets using means and sample sizes | `COMBMEAN` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Margin of Error | Confidence intervals for proportions under appropriate assumptions | `MARGERR` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Descriptive Statistics | Mean, median, mode and range | `DESCSTAT` | CE, 84 Plus | [DESCSTAT.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/statistics/DESCSTAT.8xp) | [Source](src/statistics/DESCSTAT.bas) | Mathematically Verified |
+| Standard Deviation | Population and sample standard deviation and variance | `STDDEV` | CE, 84 Plus | [STDDEV.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/statistics/STDDEV.8xp) | [Source](src/statistics/STDDEV.bas) | Mathematically Verified |
+| Quartile Calculator | Quartiles, IQR and outlier detection | `QUARTILE` | CE, 84 Plus | [QUARTILE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/statistics/QUARTILE.8xp) | [Source](src/statistics/QUARTILE.bas) | Mathematically Verified |
+| Weighted Average | Weighted means and missing values | `WTDAVG` | CE, 84 Plus | [WTDAVG.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/statistics/WTDAVG.8xp) | [Source](src/statistics/WTDAVG.bas) | Mathematically Verified |
+| Linear Regression | Line of best fit, correlation and predictions | `LINREG` | CE, 84 Plus | [LINREG.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/statistics/LINREG.8xp) | [Source](src/statistics/LINREG.bas) | Mathematically Verified |
+| Exponential Regression | Exponential models and predictions | `EXPREG` | CE, 84 Plus | [EXPREG.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/statistics/EXPREG.8xp) | [Source](src/statistics/EXPREG.bas) | Mathematically Verified |
+| Z-Score Calculator | Standardized scores and normal probabilities | `ZSCORE` | CE, 84 Plus | [ZSCORE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/statistics/ZSCORE.8xp) | [Source](src/statistics/ZSCORE.bas) | Mathematically Verified |
+| Combined Mean | Combine datasets using means and sample sizes | `COMBMEAN` | CE, 84 Plus | [COMBMEAN.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/statistics/COMBMEAN.8xp) | [Source](src/statistics/COMBMEAN.bas) | Mathematically Verified |
+| Margin of Error | Confidence intervals for proportions under appropriate assumptions | `MARGERR` | CE, 84 Plus | [MARGERR.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/statistics/MARGERR.8xp) | [Source](src/statistics/MARGERR.bas) | Mathematically Verified |
 
 ### Probability
 
@@ -238,7 +238,7 @@ Menus that run the other programs.
 | Coordinate Geometry Launcher | Menu for Coordinate Geometry | `COORD` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Geometry Launcher | Menu for Geometry | `GEOMETRY` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Trigonometry Launcher | Menu for Trigonometry | `TRIG` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Statistics Launcher | Menu for Statistics | `STATS` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Statistics Launcher | Menu for Statistics | `STATS` | CE, 84 Plus | [STATS.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/STATS.8xp) | [Source](src/launchers/STATS.bas) | Mathematically Verified |
 | Probability Launcher | Menu for Probability | `PROB` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Percentages, Rates & Financial Math Launcher | Menu for Percentages, Rates & Financial Math | `RATES` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Sequences & Number Theory Launcher | Menu for Sequences & Number Theory | `SEQUENCE` | CE, 84 Plus | Not yet | Not yet | Planned |
