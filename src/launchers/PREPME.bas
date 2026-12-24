@@ -3,9 +3,12 @@
 // Copyright (c) 2026 Isaac Tal. MIT License.
 
 Lbl P1
-Menu("PREPMECALC","ALGEBRA",01,"QUIT",ZZ)
+Menu("PREPMECALC","ALGEBRA",01,"SEQUENCES/NUM",02,"QUIT",ZZ)
 Lbl 01
 prgmALGEBRA
+Goto P1
+Lbl 02
+prgmSEQUENCE
 Goto P1
 
 Lbl ZZ
