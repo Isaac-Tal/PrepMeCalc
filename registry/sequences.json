@@ -59,6 +59,7 @@
       "menu": "PRIME FACTORS",
       "description": "Prime factors and multiplicities",
       "exam_note": null,
+      "not_solver": "Divides one whole number into primes",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -69,6 +70,7 @@
       "menu": "GCF AND LCM",
       "description": "Greatest common factor and least common multiple",
       "exam_note": null,
+      "not_solver": "Whole-number arithmetic",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -79,6 +81,7 @@
       "menu": "DIVISORS",
       "description": "List, count and sum positive divisors",
       "exam_note": null,
+      "not_solver": "Lists the divisors of a whole number",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -89,6 +92,7 @@
       "menu": "REMAINDERS",
       "description": "Quotients and remainders",
       "exam_note": null,
+      "not_solver": "Whole-number division",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -99,6 +103,7 @@
       "menu": "SCI NOTATION",
       "description": "Conversion and arithmetic in scientific notation",
       "exam_note": null,
+      "not_solver": "Arithmetic in scientific notation",
       "version": "1.0.0",
       "updated": "2026-12-24"
     }

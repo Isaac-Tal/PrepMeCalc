@@ -246,6 +246,53 @@ Menus that run the other programs.
 | PrepMeCalc Master Launcher | Menu for every installed category | `PREPME` | CE, 84 Plus | [PREPME.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/PREPME.8xp) | [Source](src/launchers/PREPME.bas) | Mathematically Verified |
 <!-- directory:end -->
 
+## Exam rules
+
+Remove PrepMeCalc programs before the SAT, the ACT, or any other official test. [Exam rules](docs/EXAM-POLICY.md) links the official policies and lists the programs that need the most care.
+
+### Programs that are not algebraic solvers
+
+We checked the source code of these programs. They only calculate with the numbers, data, or formula you enter. None of them solves an equation for an unknown, factors or simplifies an algebraic expression, or writes an equation for you.
+
+**This is not a list of programs allowed on a test.** No program here is approved by College Board or ACT, and only they decide what is allowed.
+
+<!-- not-solvers:start -->
+| Program | Filename | What it does |
+|---|---|---|
+| Fraction Toolkit | `FRACTION` | Fraction arithmetic and decimal-to-fraction conversion |
+| Function Evaluator | `FUNCEVAL` | Puts numbers into a formula you type; never solves or rewrites it |
+| Complex Numbers | `COMPLEX` | Arithmetic with two complex numbers |
+| Slope Calculator | `SLOPE` | Rise divided by run |
+| Transformation Toolkit | `TRANSFRM` | Moves points you enter |
+| Coordinate Area | `COORAREA` | Adds up corner coordinates |
+| 3D Geometry Toolkit | `GEOM3D` | Volume and surface area from the dimensions you enter |
+| Trigonometry Toolkit | `TRIGFUNC` | Trig values of an angle you enter |
+| Degree & Radian Converter | `DEGRAD` | Unit conversion |
+| Unit Circle Calculator | `UNITCIRC` | Coordinates and trig values of an angle you enter |
+| Descriptive Statistics | `DESCSTAT` | Summarizes a data list |
+| Standard Deviation | `STDDEV` | Summarizes a data list |
+| Quartile Calculator | `QUARTILE` | Summarizes a data list |
+| Probability Toolkit | `PROBTOOL` | Multiplies, adds or divides probabilities you enter |
+| Permutations & Combinations | `PERMCOMB` | Counting: nPr, nCr and factorials |
+| Binomial Probability | `BINOMPRB` | Binomial probabilities from N, P and K |
+| Expected Value | `EXPVALUE` | Averages a table of outcomes |
+| Percentage Change | `PCTCHNG` | Percent arithmetic from a starting value |
+| Unit Converter | `UNITCONV` | Unit conversion |
+| Prime Factorization | `PRIMEFAC` | Divides one whole number into primes |
+| GCF & LCM | `GCFLCM` | Whole-number arithmetic |
+| Divisors Calculator | `DIVISORS` | Lists the divisors of a whole number |
+| Remainder Calculator | `REMAINDR` | Whole-number division |
+| Scientific Notation | `SCINOT` | Arithmetic in scientific notation |
+| Vector Toolkit | `VECTOR` | Vector arithmetic |
+| Polar Coordinates | `POLAR` | Coordinate conversion |
+| Numerical Derivatives | `DERIV` | Estimates a slope by evaluating the formula you type |
+| Numerical Integration | `INTEGRAL` | Estimates an area by evaluating the formula you type |
+| Limits | `LIMITS` | Estimates a limit by evaluating the formula you type |
+| Riemann Sums | `RIEMANN` | Adds rectangle or trapezoid areas under the formula you type |
+<!-- not-solvers:end -->
+
+A program that is missing from this list either finds an unknown value, works with algebra, or was not clear enough to include. For example, `DENSITY` can find a missing mass, and `DISTANCE` simplifies radicals.
+
 ## Testing status
 
 "Mathematically Verified" means the finished `.8xp` file was run by this project's own TI-BASIC interpreter and gave correct answers. It does not mean the program was tried on a calculator. Only "Emulator Tested" and "Hardware Tested" mean that, and each needs a [dated record](tests/device-tests.json). See [how testing works](docs/TESTING.md) and [progress](PROGRESS.md).

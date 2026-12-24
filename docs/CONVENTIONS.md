@@ -130,3 +130,5 @@ Write cases as in `tests/cases/algebra/QUAD.py`. The full description of a case 
 ## Exam notes
 
 Set `exam_note` in the registry if the program solves equations, manipulates expressions, or produces equations. Otherwise use `null`. When unsure, set it.
+
+Set `not_solver` to a short reason only if you are certain that the program just calculates with what the user enters. It must not find a missing value from a result, simplify radicals, or produce an equation. The README lists these programs. When unsure, leave it out. A program cannot have both. ✔ Check it again whenever the program gains a feature.

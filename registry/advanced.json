@@ -29,6 +29,7 @@
       "menu": "VECTORS",
       "description": "Magnitude, direction, dot product and angle",
       "exam_note": null,
+      "not_solver": "Vector arithmetic",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -39,6 +40,7 @@
       "menu": "POLAR COORDS",
       "description": "Rectangular and polar conversion",
       "exam_note": null,
+      "not_solver": "Coordinate conversion",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -59,6 +61,7 @@
       "menu": "DERIVATIVES",
       "description": "Derivative approximations at a point",
       "exam_note": null,
+      "not_solver": "Estimates a slope by evaluating the formula you type",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -69,6 +72,7 @@
       "menu": "INTEGRALS",
       "description": "Definite integral approximations",
       "exam_note": null,
+      "not_solver": "Estimates an area by evaluating the formula you type",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -79,6 +83,7 @@
       "menu": "LIMITS",
       "description": "Numerical left- and right-hand estimates",
       "exam_note": null,
+      "not_solver": "Estimates a limit by evaluating the formula you type",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -89,6 +94,7 @@
       "menu": "RIEMANN SUMS",
       "description": "Left, right, midpoint and trapezoidal approximations",
       "exam_note": null,
+      "not_solver": "Adds rectangle or trapezoid areas under the formula you type",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },

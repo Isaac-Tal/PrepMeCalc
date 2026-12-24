@@ -19,6 +19,7 @@
       "menu": "SIX TRIG FUNCS",
       "description": "All six trigonometric functions",
       "exam_note": null,
+      "not_solver": "Trig values of an angle you enter",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -59,6 +60,7 @@
       "menu": "DEG TO RAD",
       "description": "Degrees, radians and multiples of π",
       "exam_note": null,
+      "not_solver": "Unit conversion",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -69,6 +71,7 @@
       "menu": "UNIT CIRCLE",
       "description": "Coordinates and trigonometric values on the unit circle",
       "exam_note": null,
+      "not_solver": "Coordinates and trig values of an angle you enter",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },

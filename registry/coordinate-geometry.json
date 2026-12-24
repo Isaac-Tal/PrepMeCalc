@@ -19,6 +19,7 @@
       "menu": "SLOPE",
       "description": "Slope between two points",
       "exam_note": null,
+      "not_solver": "Rise divided by run",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -99,6 +100,7 @@
       "menu": "TRANSFORMS",
       "description": "Reflections, rotations, translations and dilations",
       "exam_note": null,
+      "not_solver": "Moves points you enter",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -109,6 +111,7 @@
       "menu": "POLYGON AREA",
       "description": "Polygon area using the shoelace formula",
       "exam_note": null,
+      "not_solver": "Adds up corner coordinates",
       "version": "1.0.0",
       "updated": "2026-12-24"
     }

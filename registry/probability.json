@@ -19,6 +19,7 @@
       "menu": "PROB RULES",
       "description": "Independent, dependent and conditional probability",
       "exam_note": null,
+      "not_solver": "Multiplies, adds or divides probabilities you enter",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -29,6 +30,7 @@
       "menu": "PERMS/COMBS",
       "description": "nPr, nCr and factorials",
       "exam_note": null,
+      "not_solver": "Counting: nPr, nCr and factorials",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -39,6 +41,7 @@
       "menu": "BINOMIAL PROB",
       "description": "Exact and cumulative binomial probabilities",
       "exam_note": null,
+      "not_solver": "Binomial probabilities from N, P and K",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -49,6 +52,7 @@
       "menu": "EXPECTED VALUE",
       "description": "Expected outcomes from probability distributions",
       "exam_note": null,
+      "not_solver": "Averages a table of outcomes",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },

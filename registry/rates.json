@@ -29,6 +29,7 @@
       "menu": "PERCENT CHANGE",
       "description": "Increase, decrease and successive changes",
       "exam_note": null,
+      "not_solver": "Percent arithmetic from a starting value",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -109,6 +110,7 @@
       "menu": "UNIT CONVERT",
       "description": "Length, area, volume, mass, temperature and time",
       "exam_note": null,
+      "not_solver": "Unit conversion",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },

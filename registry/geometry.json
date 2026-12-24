@@ -29,6 +29,7 @@
       "menu": "3D SOLIDS",
       "description": "Volume, lateral and total surface area of 12 solids",
       "exam_note": null,
+      "not_solver": "Volume and surface area from the dimensions you enter",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },

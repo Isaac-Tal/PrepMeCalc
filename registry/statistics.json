@@ -19,6 +19,7 @@
       "menu": "MEAN/MED/MODE",
       "description": "Mean, median, mode and range",
       "exam_note": null,
+      "not_solver": "Summarizes a data list",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -29,6 +30,7 @@
       "menu": "STD DEVIATION",
       "description": "Population and sample standard deviation and variance",
       "exam_note": null,
+      "not_solver": "Summarizes a data list",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -39,6 +41,7 @@
       "menu": "QUARTILES",
       "description": "Quartiles, IQR and outlier detection",
       "exam_note": null,
+      "not_solver": "Summarizes a data list",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },

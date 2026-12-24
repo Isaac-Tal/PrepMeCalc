@@ -89,6 +89,7 @@
       "menu": "FRACTIONS",
       "description": "Simplification, conversion and arithmetic with fractions",
       "exam_note": null,
+      "not_solver": "Fraction arithmetic and decimal-to-fraction conversion",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -129,6 +130,7 @@
       "menu": "FUNCTIONS",
       "description": "Function evaluation and composition",
       "exam_note": null,
+      "not_solver": "Puts numbers into a formula you type; never solves or rewrites it",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -159,6 +161,7 @@
       "menu": "COMPLEX NUMS",
       "description": "Arithmetic, magnitude and conjugates",
       "exam_note": null,
+      "not_solver": "Arithmetic with two complex numbers",
       "version": "1.0.0",
       "updated": "2026-12-24"
     }
