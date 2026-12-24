@@ -64,3 +64,6 @@ These come from references, not from a device. Check them first when hardware is
 - `gcd(` with a zero argument. Programs avoid it.
 - How long `QUAD` takes on `1, 1, -24999997`, its slowest case.
 - **MAIN MENU** returning to a launcher, and **QUIT** leaving it.
+- `expr(Str0)` with a function typed at `F(X)=`, including keys such as SIN, LN and √ (Advanced Mathematics programs).
+- `Pause` showing a matrix, and `[J]►Frac` as the last item in a `Disp` (`MATRIX`).
+- How long `INTEGRAL` takes on `1/X` from 0 to 1, and `RIEMANN` on all four sums with 100 strips.

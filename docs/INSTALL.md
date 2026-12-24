@@ -66,6 +66,7 @@ Archiving moves a program out of RAM so that a memory reset will not erase it. A
 | `ERR:ARCHIVED` | Unarchive the program, using the steps above. |
 | `ERR:MEMORY` | Delete or archive things you do not need. The README lists how much memory each category takes. |
 | `ERR:SYNTAX` after typing a number | You probably used the minus key. Choose **Quit**, start again, and use `(-)`. |
+| An error after typing `F(X)=` | The function does not exist somewhere the program looked, such as `ln(X)` below 0, or it was mistyped. TI-BASIC cannot catch this. Choose **Quit** and try other values. |
 | `ERR:NONREAL ANS` or another error inside a program | Please [report it](https://github.com/Isaac-Tal/PrepMeCalc/issues) with what you typed. |
 | The computer does not see the calculator | Turn the calculator on, push the cable in fully, try another USB port, and reopen TI Connect CE. |
 | Answers look rounded | Check `MODE`. The programs use your number format, so choose `FLOAT` to see all the digits. |
