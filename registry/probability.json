@@ -58,7 +58,7 @@
       "file": "TWOWAY",
       "menu": "TWO-WAY TABLE",
       "description": "Marginal, joint and conditional frequencies",
-      "exam_note": null,
+      "exam_note": "Solves for missing table values from the totals",
       "version": "1.0.0",
       "updated": "2026-12-24"
     }

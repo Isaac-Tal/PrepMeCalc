@@ -37,6 +37,7 @@ These solve equations, rewrite expressions, or produce equations. That may count
 | Weighted Average | `WTDAVG` | Solves for a missing value or weight |
 | Linear Regression | `LINREG` | Produces a regression equation and solves it for predictions |
 | Exponential Regression | `EXPREG` | Produces a regression equation and solves it for predictions |
+| Two-Way Table Solver | `TWOWAY` | Solves for missing table values from the totals |
 | Combined Mean | `COMBMEAN` | Solves for the mean of a missing group |
 | Binomial Theorem | `BINOMTHM` | Rewrites expressions in exact algebraic form |
 | Conic Sections | `CONICS` | Produces equations of lines or curves |

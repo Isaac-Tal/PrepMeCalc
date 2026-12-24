@@ -18,12 +18,18 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | `STDDEV` | M, N, S, T, ʟPMF, ʟPMX |
 | `QUARTILE` | C, H, I, K, L, Q, R, T, statistics variables, ʟPMF, ʟPMO, ʟPMX |
 | `WTDAVG` | D, E, J, P, S, T, V, ʟPM, ʟPMW, ʟPMX |
+| `PROBTOOL` | A, B, C, D, M, Str6, T, U, V, W, X, ʟPM |
+| `PERMCOMB` | C, I, L, M, N, R, Str6, Str7, T, X |
+| `BINOMPRB` | J, K, M, N, P, Str6, T, U, V, W, X, ʟPM |
+| `EXPVALUE` | E, I, J, M, N, P, Q, S, T, U, V, W, X, ʟPMP, ʟPMX |
 | `LINREG` | A, B, C, G, H, J, K, L, M, N, S, T, X, Y, ʟPMX, ʟPMY |
 | `EXPREG` | C, D, E, G, H, J, K, L, M, N, S, T, X, Y, ʟPMX, ʟPMY |
 | `ZSCORE` | J, M, S, X, Y, Z, ʟPM |
+| `TWOWAY` | A, B, C, E, H, I, J, K, L, M, R, S, Str6, Str7, T, U, W, X, [J] |
 | `COMBMEAN` | A, B, C, D, J, M, N, ʟPMN, ʟPMX |
 | `MARGERR` | C, E, H, J, L, N, P, X, Z, ʟPM |
 | `ALGEBRA` | Nothing itself; the programs it runs do |
 | `TRIG` | Nothing itself; the programs it runs do |
 | `STATS` | Nothing itself; the programs it runs do |
+| `PROB` | Nothing itself; the programs it runs do |
 | `PREPME` | Nothing itself; the programs it runs do |
