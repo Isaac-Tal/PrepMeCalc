@@ -65,9 +65,9 @@ Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 by
 | Statistics and its launcher | 9 of 9 | 10,286 bytes |
 | Probability and its launcher | 5 of 5 | 6,660 bytes |
 | Percentages, Rates & Financial Math and its launcher | 12 of 12 | 14,266 bytes |
-| Sequences & Number Theory and its launcher | 0 of 9 | 0 bytes |
+| Sequences & Number Theory and its launcher | 9 of 9 | 11,046 bytes |
 | Advanced Mathematics and its launcher | 0 of 10 | 0 bytes |
-| **Everything, with PREPME** | **44 of 90** | **52,764 bytes** |
+| **Everything, with PREPME** | **53 of 90** | **63,896 bytes** |
 <!-- memory:end -->
 
 ## Program directory
@@ -201,15 +201,15 @@ Sequences, series, primes, divisors and scientific notation.
 
 | Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
 |---|---|---|---|---|---|---|
-| Arithmetic Sequences | Common difference, nth term and missing terms | `ARITHSEQ` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Geometric Sequences | Common ratio, nth term and missing terms | `GEOSEQ` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Arithmetic Series | Finite arithmetic sums | `ARITHSER` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Geometric Series | Finite and convergent infinite sums | `GEOSER` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Prime Factorization | Prime factors and multiplicities | `PRIMEFAC` | CE, 84 Plus | Not yet | Not yet | Planned |
-| GCF & LCM | Greatest common factor and least common multiple | `GCFLCM` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Divisors Calculator | List, count and sum positive divisors | `DIVISORS` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Remainder Calculator | Quotients and remainders | `REMAINDR` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Scientific Notation | Conversion and arithmetic in scientific notation | `SCINOT` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Arithmetic Sequences | Common difference, nth term and missing terms | `ARITHSEQ` | CE, 84 Plus | [ARITHSEQ.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/sequences/ARITHSEQ.8xp) | [Source](src/sequences/ARITHSEQ.bas) | Mathematically Verified |
+| Geometric Sequences | Common ratio, nth term and missing terms | `GEOSEQ` | CE, 84 Plus | [GEOSEQ.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/sequences/GEOSEQ.8xp) | [Source](src/sequences/GEOSEQ.bas) | Mathematically Verified |
+| Arithmetic Series | Finite arithmetic sums | `ARITHSER` | CE, 84 Plus | [ARITHSER.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/sequences/ARITHSER.8xp) | [Source](src/sequences/ARITHSER.bas) | Mathematically Verified |
+| Geometric Series | Finite and convergent infinite sums | `GEOSER` | CE, 84 Plus | [GEOSER.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/sequences/GEOSER.8xp) | [Source](src/sequences/GEOSER.bas) | Mathematically Verified |
+| Prime Factorization | Prime factors and multiplicities | `PRIMEFAC` | CE, 84 Plus | [PRIMEFAC.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/sequences/PRIMEFAC.8xp) | [Source](src/sequences/PRIMEFAC.bas) | Mathematically Verified |
+| GCF & LCM | Greatest common factor and least common multiple | `GCFLCM` | CE, 84 Plus | [GCFLCM.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/sequences/GCFLCM.8xp) | [Source](src/sequences/GCFLCM.bas) | Mathematically Verified |
+| Divisors Calculator | List, count and sum positive divisors | `DIVISORS` | CE, 84 Plus | [DIVISORS.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/sequences/DIVISORS.8xp) | [Source](src/sequences/DIVISORS.bas) | Mathematically Verified |
+| Remainder Calculator | Quotients and remainders | `REMAINDR` | CE, 84 Plus | [REMAINDR.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/sequences/REMAINDR.8xp) | [Source](src/sequences/REMAINDR.bas) | Mathematically Verified |
+| Scientific Notation | Conversion and arithmetic in scientific notation | `SCINOT` | CE, 84 Plus | [SCINOT.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/sequences/SCINOT.8xp) | [Source](src/sequences/SCINOT.bas) | Mathematically Verified |
 
 ### Advanced Mathematics
 
@@ -241,7 +241,7 @@ Menus that run the other programs.
 | Statistics Launcher | Menu for Statistics | `STATS` | CE, 84 Plus | [STATS.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/STATS.8xp) | [Source](src/launchers/STATS.bas) | Mathematically Verified |
 | Probability Launcher | Menu for Probability | `PROB` | CE, 84 Plus | [PROB.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/PROB.8xp) | [Source](src/launchers/PROB.bas) | Mathematically Verified |
 | Percentages, Rates & Financial Math Launcher | Menu for Percentages, Rates & Financial Math | `RATES` | CE, 84 Plus | [RATES.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/RATES.8xp) | [Source](src/launchers/RATES.bas) | Mathematically Verified |
-| Sequences & Number Theory Launcher | Menu for Sequences & Number Theory | `SEQUENCE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Sequences & Number Theory Launcher | Menu for Sequences & Number Theory | `SEQUENCE` | CE, 84 Plus | [SEQUENCE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/SEQUENCE.8xp) | [Source](src/launchers/SEQUENCE.bas) | Mathematically Verified |
 | Advanced Mathematics Launcher | Menu for Advanced Mathematics | `ADVANCED` | CE, 84 Plus | Not yet | Not yet | Planned |
 | PrepMeCalc Master Launcher | Menu for every installed category | `PREPME` | CE, 84 Plus | [PREPME.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/PREPME.8xp) | [Source](src/launchers/PREPME.bas) | Mathematically Verified |
 <!-- directory:end -->

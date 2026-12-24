@@ -50,10 +50,20 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | `UNITCONV` | A, C, F, I, N, Str6, T, X, Z, ʟPM |
 | `RATIO` | A, B, C, D, E, G, I, K, N, P, S, T, X, Z, ʟPM |
 | `DENSITY` | D, G, M, N, R, V, X, Z, ʟPM |
+| `ARITHSEQ` | A, B, C, D, M, N, P, Str6, U, V, W, ʟPM |
+| `GEOSEQ` | A, B, C, I, K, M, N, P, Q, R, Str6, T, V, Z, ʟPM |
+| `ARITHSER` | A, B, C, D, I, J, L, N, S, T, X, Y, Z, ʟPM |
+| `GEOSER` | A, K, N, Q, R, S, Str6, T, X, ʟPM |
+| `PRIMEFAC` | E, I, J, K, L, M, N, P, Str6, Str7, Str8, ʟPMC, ʟPME, ʟPMP |
+| `GCFLCM` | A, E, G, I, L, N, Str6, T |
+| `DIVISORS` | I, K, M, N, P, ʟPMC, ʟPMD, ʟPMT |
+| `REMAINDR` | A, B, K, P, Q, R |
+| `SCINOT` | A, B, C, D, E, L, M, O, S, Str6, Str7, X, ʟPM |
 | `ALGEBRA` | Nothing itself; the programs it runs do |
 | `COORD` | Nothing itself; the programs it runs do |
 | `TRIG` | Nothing itself; the programs it runs do |
 | `STATS` | Nothing itself; the programs it runs do |
 | `PROB` | Nothing itself; the programs it runs do |
 | `RATES` | Nothing itself; the programs it runs do |
+| `SEQUENCE` | Nothing itself; the programs it runs do |
 | `PREPME` | Nothing itself; the programs it runs do |

@@ -18,7 +18,7 @@
       "file": "ARITHSEQ",
       "menu": "ARITH SEQ",
       "description": "Common difference, nth term and missing terms",
-      "exam_note": null,
+      "exam_note": "Solves equations exactly or numerically",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -28,7 +28,7 @@
       "file": "GEOSEQ",
       "menu": "GEOMETRIC SEQ",
       "description": "Common ratio, nth term and missing terms",
-      "exam_note": null,
+      "exam_note": "Solves equations exactly or numerically",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -38,7 +38,7 @@
       "file": "ARITHSER",
       "menu": "ARITH SERIES",
       "description": "Finite arithmetic sums",
-      "exam_note": null,
+      "exam_note": "Solves equations exactly or numerically",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -48,7 +48,7 @@
       "file": "GEOSER",
       "menu": "GEOM SERIES",
       "description": "Finite and convergent infinite sums",
-      "exam_note": null,
+      "exam_note": "Solves equations exactly or numerically",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },

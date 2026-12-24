@@ -42,6 +42,10 @@ These solve equations, rewrite expressions, or produce equations. That may count
 | Exponential Growth & Decay | `GROWTH` | Solves equations exactly or numerically |
 | Compound Interest | `COMPINT` | Solves equations exactly or numerically |
 | Doubling & Half-Life | `HALFLIFE` | Solves equations exactly or numerically |
+| Arithmetic Sequences | `ARITHSEQ` | Solves equations exactly or numerically |
+| Geometric Sequences | `GEOSEQ` | Solves equations exactly or numerically |
+| Arithmetic Series | `ARITHSER` | Solves equations exactly or numerically |
+| Geometric Series | `GEOSER` | Solves equations exactly or numerically |
 | Binomial Theorem | `BINOMTHM` | Rewrites expressions in exact algebraic form |
 | Conic Sections | `CONICS` | Produces equations of lines or curves |
 | Newton's Method | `NEWTON` | Solves equations exactly or numerically |
