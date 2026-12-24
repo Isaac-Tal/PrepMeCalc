@@ -38,9 +38,22 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | `TWOWAY` | A, B, C, E, H, I, J, K, L, M, R, S, Str6, Str7, T, U, W, X, [J] |
 | `COMBMEAN` | A, B, C, D, J, M, N, ʟPMN, ʟPMX |
 | `MARGERR` | C, E, H, J, L, N, P, X, Z, ʟPM |
+| `PERCENT` | A, B, D, G, N, P, X, Z, ʟPM |
+| `PCTCHNG` | A, B, E, F, N, P, Z, ʟPM |
+| `GROWTH` | F, G, R, S, T, U, X, Z, ʟPM |
+| `SIMPLINT` | D, G, I, N, P, R, T, X, Z, ʟPM |
+| `COMPINT` | A, K, N, P, R, T, X, Z, ʟPM |
+| `HALFLIFE` | B, F, G, H, L, R, S, T, Z, ʟPM |
+| `DISTRATE` | A, B, D, G, N, R, S, T, X, Z, ʟPM |
+| `WORKRATE` | C, D, E, G, I, J, L, M, N, R, S, T, X, Z |
+| `MIXTURE` | A, D, E, G, I, M, N, P, Q, S, T, W, X, Z, ʟPM |
+| `UNITCONV` | A, C, F, I, N, Str6, T, X, Z, ʟPM |
+| `RATIO` | A, B, C, D, E, G, I, K, N, P, S, T, X, Z, ʟPM |
+| `DENSITY` | D, G, M, N, R, V, X, Z, ʟPM |
 | `ALGEBRA` | Nothing itself; the programs it runs do |
 | `COORD` | Nothing itself; the programs it runs do |
 | `TRIG` | Nothing itself; the programs it runs do |
 | `STATS` | Nothing itself; the programs it runs do |
 | `PROB` | Nothing itself; the programs it runs do |
+| `RATES` | Nothing itself; the programs it runs do |
 | `PREPME` | Nothing itself; the programs it runs do |

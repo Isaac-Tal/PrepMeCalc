@@ -64,10 +64,10 @@ Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 by
 | Trigonometry and its launcher | 7 of 7 | 6,763 bytes |
 | Statistics and its launcher | 9 of 9 | 10,286 bytes |
 | Probability and its launcher | 5 of 5 | 6,660 bytes |
-| Percentages, Rates & Financial Math and its launcher | 0 of 12 | 0 bytes |
+| Percentages, Rates & Financial Math and its launcher | 12 of 12 | 14,266 bytes |
 | Sequences & Number Theory and its launcher | 0 of 9 | 0 bytes |
 | Advanced Mathematics and its launcher | 0 of 10 | 0 bytes |
-| **Everything, with PREPME** | **32 of 90** | **38,464 bytes** |
+| **Everything, with PREPME** | **44 of 90** | **52,764 bytes** |
 <!-- memory:end -->
 
 ## Program directory
@@ -182,18 +182,18 @@ Percentages, interest, growth, motion, work, mixtures and units.
 
 | Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
 |---|---|---|---|---|---|---|
-| Percentage Toolkit | Percentages and reverse percentages | `PERCENT` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Percentage Change | Increase, decrease and successive changes | `PCTCHNG` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Exponential Growth & Decay | Initial value, final value, rate and time | `GROWTH` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Simple Interest | Principal, interest, rate and time | `SIMPLINT` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Compound Interest | Periodic and continuous compounding | `COMPINT` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Doubling & Half-Life | Growth and decay time calculations | `HALFLIFE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Distance, Rate & Time | Solve for any missing variable | `DISTRATE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Combined Work | Multiple workers completing a task | `WORKRATE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Mixture Solver | Concentrations and weighted mixtures | `MIXTURE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Unit Converter | Length, area, volume, mass, temperature and time | `UNITCONV` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Ratio Solver | Equivalent ratios and splitting totals | `RATIO` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Density Solver | Mass, volume and density | `DENSITY` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Percentage Toolkit | Percentages and reverse percentages | `PERCENT` | CE, 84 Plus | [PERCENT.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/rates/PERCENT.8xp) | [Source](src/rates/PERCENT.bas) | Mathematically Verified |
+| Percentage Change | Increase, decrease and successive changes | `PCTCHNG` | CE, 84 Plus | [PCTCHNG.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/rates/PCTCHNG.8xp) | [Source](src/rates/PCTCHNG.bas) | Mathematically Verified |
+| Exponential Growth & Decay | Initial value, final value, rate and time | `GROWTH` | CE, 84 Plus | [GROWTH.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/rates/GROWTH.8xp) | [Source](src/rates/GROWTH.bas) | Mathematically Verified |
+| Simple Interest | Principal, interest, rate and time | `SIMPLINT` | CE, 84 Plus | [SIMPLINT.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/rates/SIMPLINT.8xp) | [Source](src/rates/SIMPLINT.bas) | Mathematically Verified |
+| Compound Interest | Periodic and continuous compounding | `COMPINT` | CE, 84 Plus | [COMPINT.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/rates/COMPINT.8xp) | [Source](src/rates/COMPINT.bas) | Mathematically Verified |
+| Doubling & Half-Life | Growth and decay time calculations | `HALFLIFE` | CE, 84 Plus | [HALFLIFE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/rates/HALFLIFE.8xp) | [Source](src/rates/HALFLIFE.bas) | Mathematically Verified |
+| Distance, Rate & Time | Solve for any missing variable | `DISTRATE` | CE, 84 Plus | [DISTRATE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/rates/DISTRATE.8xp) | [Source](src/rates/DISTRATE.bas) | Mathematically Verified |
+| Combined Work | Multiple workers completing a task | `WORKRATE` | CE, 84 Plus | [WORKRATE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/rates/WORKRATE.8xp) | [Source](src/rates/WORKRATE.bas) | Mathematically Verified |
+| Mixture Solver | Concentrations and weighted mixtures | `MIXTURE` | CE, 84 Plus | [MIXTURE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/rates/MIXTURE.8xp) | [Source](src/rates/MIXTURE.bas) | Mathematically Verified |
+| Unit Converter | Length, area, volume, mass, temperature and time | `UNITCONV` | CE, 84 Plus | [UNITCONV.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/rates/UNITCONV.8xp) | [Source](src/rates/UNITCONV.bas) | Mathematically Verified |
+| Ratio Solver | Equivalent ratios and splitting totals | `RATIO` | CE, 84 Plus | [RATIO.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/rates/RATIO.8xp) | [Source](src/rates/RATIO.bas) | Mathematically Verified |
+| Density Solver | Mass, volume and density | `DENSITY` | CE, 84 Plus | [DENSITY.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/rates/DENSITY.8xp) | [Source](src/rates/DENSITY.bas) | Mathematically Verified |
 
 ### Sequences & Number Theory
 
@@ -240,7 +240,7 @@ Menus that run the other programs.
 | Trigonometry Launcher | Menu for Trigonometry | `TRIG` | CE, 84 Plus | [TRIG.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/TRIG.8xp) | [Source](src/launchers/TRIG.bas) | Mathematically Verified |
 | Statistics Launcher | Menu for Statistics | `STATS` | CE, 84 Plus | [STATS.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/STATS.8xp) | [Source](src/launchers/STATS.bas) | Mathematically Verified |
 | Probability Launcher | Menu for Probability | `PROB` | CE, 84 Plus | [PROB.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/PROB.8xp) | [Source](src/launchers/PROB.bas) | Mathematically Verified |
-| Percentages, Rates & Financial Math Launcher | Menu for Percentages, Rates & Financial Math | `RATES` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Percentages, Rates & Financial Math Launcher | Menu for Percentages, Rates & Financial Math | `RATES` | CE, 84 Plus | [RATES.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/RATES.8xp) | [Source](src/launchers/RATES.bas) | Mathematically Verified |
 | Sequences & Number Theory Launcher | Menu for Sequences & Number Theory | `SEQUENCE` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Advanced Mathematics Launcher | Menu for Advanced Mathematics | `ADVANCED` | CE, 84 Plus | Not yet | Not yet | Planned |
 | PrepMeCalc Master Launcher | Menu for every installed category | `PREPME` | CE, 84 Plus | [PREPME.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/PREPME.8xp) | [Source](src/launchers/PREPME.bas) | Mathematically Verified |

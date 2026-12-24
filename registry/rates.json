@@ -38,7 +38,7 @@
       "file": "GROWTH",
       "menu": "GROWTH/DECAY",
       "description": "Initial value, final value, rate and time",
-      "exam_note": null,
+      "exam_note": "Solves equations exactly or numerically",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -58,7 +58,7 @@
       "file": "COMPINT",
       "menu": "COMPOUND INT",
       "description": "Periodic and continuous compounding",
-      "exam_note": null,
+      "exam_note": "Solves equations exactly or numerically",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
@@ -68,7 +68,7 @@
       "file": "HALFLIFE",
       "menu": "DOUBLE/HALF",
       "description": "Growth and decay time calculations",
-      "exam_note": null,
+      "exam_note": "Solves equations exactly or numerically",
       "version": "1.0.0",
       "updated": "2026-12-24"
     },
