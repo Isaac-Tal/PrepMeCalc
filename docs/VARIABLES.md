@@ -7,5 +7,11 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | Program | Overwrites |
 |---|---|
 | `QUAD` | A, B, C, D, G, H, I, J, K, L, M, N, P, Q, R, S, Str6, Str7, Str8, Str9, T, X, Y, ʟPM |
+| `PROBTOOL` | A, B, C, D, M, Str6, T, U, V, W, X, ʟPM |
+| `PERMCOMB` | C, I, L, M, N, R, Str6, Str7, T, X |
+| `BINOMPRB` | J, K, M, N, P, Str6, T, U, V, W, X, ʟPM |
+| `EXPVALUE` | E, I, J, M, N, P, Q, S, T, U, V, W, X, ʟPMP, ʟPMX |
+| `TWOWAY` | A, B, C, E, H, I, J, K, L, M, R, S, Str6, Str7, T, U, W, X, [J] |
 | `ALGEBRA` | Nothing itself; the programs it runs do |
+| `PROB` | Nothing itself; the programs it runs do |
 | `PREPME` | Nothing itself; the programs it runs do |

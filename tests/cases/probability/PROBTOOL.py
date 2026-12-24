@@ -1,0 +1,40 @@
+"""Probability Toolkit. Expected values were worked out by hand, not copied from the program."""
+from ti.harness import Case
+
+RANGE = ["PROBABILITIES", "MUST BE FROM", "0 TO 1"]
+
+CASES = [
+    Case("single event", ["SINGLE EVENT", 3, 12], {"P(EVENT)=": [0.25, "1/4"], "P(NOT EVENT)=": 0.75}),
+    Case("geometric probability with decimals", ["SINGLE EVENT", 2.5, 7.5], {"P(EVENT)=": [1 / 3, "1/3"]}),
+    Case("independent", ["INDEPENDENT", 0.5, 0.4],
+         {"P(A AND B)=": [0.2, "1/5"], "P(A OR B)=": 0.7, "P(NEITHER)=": 0.3, "P(ONLY A)=": 0.3,
+          "P(ONLY B)=": 0.2, "P(EXACTLY ONE)=": 0.5}),
+    Case("independent with fractions", ["INDEPENDENT", "1/6", "5/13"], {"P(A AND B)=": [5 / 78, "5/78"]}),
+    Case("dependent: two aces", ["DEPENDENT", "4/52", "3/51"],
+         {"P(A AND B)=": [1 / 221, "1/221"], "P(A, NOT B)=": 16 / 221, "P(NOT A)=": 12 / 13}),
+    Case("conditional", ["CONDITIONAL", 0.12, 0.3], {"P(A GIVEN B)=": [0.4, "2/5"], "NOT A GIVEN B=": 0.6}),
+    Case("A or B", ["A OR B", 0.5, 0.4, 0.15],
+         {"P(A OR B)=": [0.75, "3/4"], "P(NEITHER)=": 0.25, "P(EXACTLY ONE)=": 0.6}),
+    Case("run again", ["SINGLE EVENT", 1, 2, "AGAIN", "SINGLE EVENT", 1, 5, "MAIN MENU"],
+         {"P(EVENT)=": [0.5, "1/2", 0.2, "1/5"]}),
+    Case("leave from the first menu", ["CONDITIONAL", 1, 1, "AGAIN", "MAIN MENU"], {"P(A GIVEN B)=": 1}, kind="edge"),
+    Case("impossible event", ["SINGLE EVENT", 0, 9], {"P(EVENT)=": 0, "P(NOT EVENT)=": 1}, hides=["EXACT ANSWER"], kind="edge"),
+    Case("certain event", ["SINGLE EVENT", 9, 9], {"P(EVENT)=": 1, "P(NOT EVENT)=": 0}, hides=["EXACT ANSWER"], kind="edge"),
+    Case("no small fraction", ["INDEPENDENT", 0.123456789, 0.987654321], {"P(A AND B)=": 0.123456789 * 0.987654321},
+         hides=["EXACT ANSWER"], kind="edge"),
+    Case("thirds that fill everything", ["A OR B", "1/3", "2/3", 0], {"P(A OR B)=": 1, "P(NEITHER)=": 0,
+         "P(EXACTLY ONE)=": 1}, kind="edge"),
+    Case("same event twice", ["A OR B", "1/7", "1/7", "1/7"], {"P(A OR B)=": [1 / 7, "1/7"], "P(EXACTLY ONE)=": 0},
+         kind="edge"),
+    Case("condition never happens", ["CONDITIONAL", 0, 0], shows=["UNDEFINED"], kind="edge"),
+    Case("more favorable than total", ["SINGLE EVENT", 7, 5], shows=["NEED TOTAL ABOVE"], kind="invalid"),
+    Case("total of zero", ["SINGLE EVENT", 0, 0], shows=["NEED TOTAL ABOVE"], kind="invalid"),
+    Case("negative count", ["SINGLE EVENT", -1, 5], shows=["NEED TOTAL ABOVE"], kind="invalid"),
+    Case("complex count", ["SINGLE EVENT", "𝑖", 5], shows=["NEED TOTAL ABOVE"], kind="invalid"),
+    Case("percent typed as a whole number", ["INDEPENDENT", 50, 0.5], shows=RANGE, kind="invalid"),
+    Case("negative probability", ["DEPENDENT", 0.5, -0.1], shows=RANGE, kind="invalid"),
+    Case("complex probability", ["CONDITIONAL", "2𝑖", 0.5], shows=RANGE, kind="invalid"),
+    Case("both above given", ["CONDITIONAL", 0.5, 0.4], shows=["NOT POSSIBLE:"], kind="invalid"),
+    Case("overlap too large", ["A OR B", 0.5, 0.2, 0.3], shows=["NOT POSSIBLE:"], kind="invalid"),
+    Case("overlap too small", ["A OR B", 0.8, 0.7, 0.1], shows=["NOT POSSIBLE:"], kind="invalid"),
+]

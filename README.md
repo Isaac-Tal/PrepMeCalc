@@ -63,11 +63,11 @@ Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 by
 | Geometry and its launcher | 0 of 13 | 0 bytes |
 | Trigonometry and its launcher | 0 of 7 | 0 bytes |
 | Statistics and its launcher | 0 of 9 | 0 bytes |
-| Probability and its launcher | 0 of 5 | 0 bytes |
+| Probability and its launcher | 5 of 5 | 6,660 bytes |
 | Percentages, Rates & Financial Math and its launcher | 0 of 12 | 0 bytes |
 | Sequences & Number Theory and its launcher | 0 of 9 | 0 bytes |
 | Advanced Mathematics and its launcher | 0 of 10 | 0 bytes |
-| **Everything, with PREPME** | **1 of 90** | **1,958 bytes** |
+| **Everything, with PREPME** | **6 of 90** | **8,649 bytes** |
 <!-- memory:end -->
 
 ## Program directory
@@ -170,11 +170,11 @@ Events, counting, distributions and two-way tables.
 
 | Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
 |---|---|---|---|---|---|---|
-| Probability Toolkit | Independent, dependent and conditional probability | `PROBTOOL` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Permutations & Combinations | nPr, nCr and factorials | `PERMCOMB` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Binomial Probability | Exact and cumulative binomial probabilities | `BINOMPRB` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Expected Value | Expected outcomes from probability distributions | `EXPVALUE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Two-Way Table Solver | Marginal, joint and conditional frequencies | `TWOWAY` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Probability Toolkit | Independent, dependent and conditional probability | `PROBTOOL` | CE, 84 Plus | [PROBTOOL.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/probability/PROBTOOL.8xp) | [Source](src/probability/PROBTOOL.bas) | Mathematically Verified |
+| Permutations & Combinations | nPr, nCr and factorials | `PERMCOMB` | CE, 84 Plus | [PERMCOMB.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/probability/PERMCOMB.8xp) | [Source](src/probability/PERMCOMB.bas) | Mathematically Verified |
+| Binomial Probability | Exact and cumulative binomial probabilities | `BINOMPRB` | CE, 84 Plus | [BINOMPRB.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/probability/BINOMPRB.8xp) | [Source](src/probability/BINOMPRB.bas) | Mathematically Verified |
+| Expected Value | Expected outcomes from probability distributions | `EXPVALUE` | CE, 84 Plus | [EXPVALUE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/probability/EXPVALUE.8xp) | [Source](src/probability/EXPVALUE.bas) | Mathematically Verified |
+| Two-Way Table Solver | Marginal, joint and conditional frequencies | `TWOWAY` | CE, 84 Plus | [TWOWAY.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/probability/TWOWAY.8xp) | [Source](src/probability/TWOWAY.bas) | Mathematically Verified |
 
 ### Percentages, Rates & Financial Math
 
@@ -239,7 +239,7 @@ Menus that run the other programs.
 | Geometry Launcher | Menu for Geometry | `GEOMETRY` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Trigonometry Launcher | Menu for Trigonometry | `TRIG` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Statistics Launcher | Menu for Statistics | `STATS` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Probability Launcher | Menu for Probability | `PROB` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Probability Launcher | Menu for Probability | `PROB` | CE, 84 Plus | [PROB.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/PROB.8xp) | [Source](src/launchers/PROB.bas) | Mathematically Verified |
 | Percentages, Rates & Financial Math Launcher | Menu for Percentages, Rates & Financial Math | `RATES` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Sequences & Number Theory Launcher | Menu for Sequences & Number Theory | `SEQUENCE` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Advanced Mathematics Launcher | Menu for Advanced Mathematics | `ADVANCED` | CE, 84 Plus | Not yet | Not yet | Planned |
