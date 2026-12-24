@@ -1,0 +1,37 @@
+"""Absolute Value Solver. Answers worked out by hand."""
+from ti.harness import Case
+
+EQ, LT, LE, GT, GE, LIN = ["ABS(AX+B)" + s for s in ("=C", "<C", "≤C", ">C", "≥C", "=CX+D")]
+CASES = [
+    Case("equation", [EQ, 2, -3, 7], {"X1=": -2, "X2=": 5}, ["2 SOLUTIONS"], ["EXACT"]),
+    Case("equation, fractions, negative A", [EQ, -3, 1, 4], {"X1=": [-1, -1], "X2=": [5 / 3, "5/3"]}, ["EXACT VALUES"]),
+    Case("less than", [LT, 1, -4, 3], {"X>": 1, "AND X<": 7}),
+    Case("at most", [LE, 2, 1, 5], {"X≥": -3, "AND X≤": 2}),
+    Case("greater than", [GT, 2, 0, 3], {"X<": -1.5, "OR X>": 1.5, "X1=": "-3/2", "X2=": "3/2"}),
+    Case("at least", [GE, -1, 2, 6], {"X≤": -4, "OR X≥": 8}),
+    Case("linear right side, two solutions", [LIN, 2, 1, 1, 5], {"X1=": -2, "X2=": 4}, ["2 SOLUTIONS"]),
+    Case("linear right side, one is extraneous", [LIN, 1, -1, 2, 1], {"X=": 0}, ["1 SOLUTION"]),
+    Case("linear right side, fraction", [LIN, 1, -2, 2, 0], {"X=": 2 / 3, "X1=": "2/3"}, ["1 SOLUTION"]),
+    Case("linear right side, none", [LIN, 1, 0, 1, -4], shows=["NO SOLUTION"]),
+    Case("equation, C=0", [EQ, 3, 1, 0], {"X=": -1 / 3, "X1=": "-1/3"}, ["1 SOLUTION"], ["X2="], kind="edge"),
+    Case("less than 0", [LT, 1, 1, 0], shows=["NO SOLUTION"], kind="edge"),
+    Case("at most 0", [LE, 1, 1, 0], {"X=": -1}, ["1 SOLUTION"], kind="edge"),
+    Case("greater than 0", [GT, 1, 1, 0], {"EXCEPT X=": -1}, ["ALL REAL NUMBERS"], kind="edge"),
+    Case("at least 0", [GE, 1, 1, 0], shows=["ALL REAL NUMBERS"], hides=["EXCEPT"], kind="edge"),
+    Case("equals a negative", [EQ, 1, 1, -2], shows=["NO SOLUTION"], kind="edge"),
+    Case("less than a negative", [LT, 1, 1, -2], shows=["NO SOLUTION"], kind="edge"),
+    Case("at most a negative", [LE, 1, 1, -2], shows=["NO SOLUTION"], kind="edge"),
+    Case("greater than a negative", [GT, 1, 1, -2], shows=["ALL REAL NUMBERS"], kind="edge"),
+    Case("at least a negative", [GE, 1, 1, -2], shows=["ALL REAL NUMBERS"], kind="edge"),
+    Case("no X, true", [EQ, 0, -5, 5], shows=["ALL REAL NUMBERS"], kind="edge"),
+    Case("no X, false", [GT, 0, -5, 5], shows=["NO SOLUTION"], kind="edge"),
+    Case("same line on both sides", [LIN, 1, 0, 1, 0], {"X≥": 0}, ["INFINITELY MANY"], kind="edge"),
+    Case("opposite line on both sides", [LIN, 2, -6, -2, 6], {"X≤": 3}, ["INFINITELY MANY"], kind="edge"),
+    Case("both meet at the corner", [LIN, 1, -2, 3, -6], {"X=": 2}, ["1 SOLUTION"], kind="edge"),
+    Case("constants, equal", [LIN, 0, -3, 0, 3], shows=["ALL REAL NUMBERS"], kind="edge"),
+    Case("constants, different", [LIN, 0, -3, 0, -3], shows=["NO SOLUTION"], kind="edge"),
+    Case("constant inside", [LIN, 0, -4, 2, 0], {"X=": 2}, ["1 SOLUTION"], kind="edge"),
+    Case("complex number", [EQ, 1, "𝑖", 1], shows=["USE REAL NUMBERS"], kind="invalid"),
+    Case("huge number", [LIN, 1, 1, 1, "1ᴇ90"], shows=["NUMBERS ARE TOO"], kind="invalid"),
+    Case("run again", [EQ, 1, 0, 2, "AGAIN", LT, 1, 0, 2, "MAIN MENU"], {"X1=": -2, "X2=": 2, "X>": -2, "AND X<": 2}),
+]
