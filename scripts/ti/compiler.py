@@ -192,6 +192,9 @@ def lint(name: str, lines: list[tuple[int, str]]) -> tuple[list[str], set[str], 
         problems.append(f"{name} line {number}: {message}")
 
     for number, text in lines:
+        for typed, token in (("!=", "≠"), (">=", "≥"), ("<=", "≤")):
+            if typed in text:
+                bad(number, f"{typed} compiles to {token}, even inside text; type {token} or put a space between")
         try:
             tokens = token_names(to_tokens(text))
         except ValueError as err:

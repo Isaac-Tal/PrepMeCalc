@@ -52,6 +52,7 @@ def test_launcher_pages(count):
     ("1→L₁(1)", "overwrites the user's L₁"),
     ("Degree", "changes the user's mode"),
     ("For(I,1,3)", "no End"),
+    ('Disp "N!=",3', "compiles to ≠"),
     ('Disp "THIS TEXT IS TOO LONG"', "over 16 columns"),
 ])
 def test_linter_catches(source, message):

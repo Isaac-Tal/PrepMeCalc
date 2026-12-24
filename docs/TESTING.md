@@ -64,3 +64,10 @@ These come from references, not from a device. Check them first when hardware is
 - `gcd(` with a zero argument. Programs avoid it.
 - How long `QUAD` takes on `1, 1, -24999997`, its slowest case.
 - **MAIN MENU** returning to a launcher, and **QUIT** leaving it.
+- Exact values in `TRIGFUNC` and `UNITCIRC`, which count on `sub(` treating `√(` as one character.
+- `R►Pθ(` in `LAWCOS`, in both Radian and Degree mode.
+- Typing `π` at an `Input` prompt.
+- Typing a list, or `L₁`, at an `Input` that stores to a named list (Statistics programs).
+- Scrolling a long list shown with `Pause`.
+- `imag(` on a list of real numbers, and `mean(` and `median(` with a frequency list.
+- The `%` sign in program text.
