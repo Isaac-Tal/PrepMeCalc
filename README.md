@@ -7,7 +7,7 @@
 ![Calculator: TI-84 Plus CE](https://img.shields.io/badge/calculator-TI--84%20Plus%20CE-black.svg)
 ![Language: TI-BASIC](https://img.shields.io/badge/language-TI--BASIC-green.svg)
 
-PrepMeCalc is a growing collection of small calculator programs, planned to reach 90, plus menus that tie them together. Each one is a real `.8xp` file you copy to your calculator, with readable source code beside it. It is made by Isaac Tal and belongs with PrepMeSAT and PrepMeACT.
+PrepMeCalc is a collection of 90 small calculator programs, plus 10 menus that tie them together. Each one is a real `.8xp` file you copy to your calculator, with readable source code beside it. It is made by Isaac Tal and belongs with PrepMeSAT and PrepMeACT.
 
 > [!IMPORTANT]
 > These are study tools. **Remove them before an official test.** The SAT requires you to remove programs with algebra functionality, and the ACT requires you to remove programs with computer algebra functionality. See [exam rules](docs/EXAM-POLICY.md).
@@ -66,8 +66,8 @@ Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 by
 | Probability and its launcher | 5 of 5 | 6,660 bytes |
 | Percentages, Rates & Financial Math and its launcher | 12 of 12 | 14,266 bytes |
 | Sequences & Number Theory and its launcher | 9 of 9 | 11,046 bytes |
-| Advanced Mathematics and its launcher | 10 of 10 | 12,471 bytes |
-| **Everything, with PREPME** | **90 of 90** | **108,928 bytes** |
+| Advanced Mathematics and its launcher | 10 of 10 | 12,489 bytes |
+| **Everything, with PREPME** | **90 of 90** | **108,946 bytes** |
 <!-- memory:end -->
 
 ## Program directory

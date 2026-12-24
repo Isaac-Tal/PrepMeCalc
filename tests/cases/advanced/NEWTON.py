@@ -23,6 +23,7 @@ CASES = [
     Case("no real root", ["X²+1", 0.7], shows=["NO ROOT FOUND."], hides=[A], kind="edge"),
     Case("runs away", ["1/X", 1], shows=["NO ROOT FOUND."], hides=[A], kind="edge"),
     Case("swings out from a vertical tangent", ["³√(X)", 1], shows=["NO ROOT FOUND."], hides=[A], kind="edge"),
+    Case("still settling after 50 steps", ["X³-X", 99999999], {A: 1}, ["ONLY A FEW GOOD"], tol=1e-4, kind="edge"),
     Case("complex refused", ["X²-2", "𝑖"], shows=["USE A REAL GUESS"], kind="invalid"),
     Case("huge guess", ["X²-2", "1ᴇ50"], shows=["USE A REAL GUESS"], kind="invalid"),
     Case("run again", ["X-1", 5, "AGAIN", "X-2", 5, "MAIN MENU"], {A: [1, 2]}),

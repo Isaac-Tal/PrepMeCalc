@@ -21,7 +21,7 @@ jobs:
       - name: Build every program and compare with the committed files
         run: python scripts/build.py --check
       - name: Run all tests
-        run: python -m pytest -q
+        run: python -m pytest -q -n auto
 
   # If main is only missing regenerated files (for example after two merges), update them.
   update:
@@ -39,7 +39,7 @@ jobs:
       - name: Regenerate, test, and commit
         run: |
           python scripts/build.py
-          python -m pytest -q
+          python -m pytest -q -n auto
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A

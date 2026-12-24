@@ -3421,9 +3421,9 @@
       "category": "Advanced Mathematics",
       "filename": "NEWTON.8xp",
       "version": "1.0.0",
-      "fileSize": 876,
-      "calculatorMemory": 815,
-      "sha256": "a07403cbc4f407cc8dfe30785ddc62c5168f70685bb307a1bd5843d934f0458e",
+      "fileSize": 894,
+      "calculatorMemory": 833,
+      "sha256": "0581b943f89e8d6d7a4c0bbfeced7cb7283b4e93fb2b7aa8725e3ac066120c15",
       "supportedCalculators": [
         "TI-84 Plus CE",
         "TI-84 Plus CE Python Edition",
@@ -3447,7 +3447,7 @@
         "ʟPM"
       ],
       "examNote": "Solves equations exactly or numerically",
-      "testCases": 19,
+      "testCases": 20,
       "testingStatus": "Mathematically Verified",
       "lastUpdated": "2026-12-24"
     },

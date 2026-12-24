@@ -65,6 +65,9 @@ If abs(A)<1ᴇ⁻12
 0→A
 A→X
 Disp "ROOT IS ABOUT=",A,"F(ROOT)=",expr(Str0),"STEPS=",N
+// Pause first, so that the root does not scroll away.
+If S>1ᴇ⁻9*(1+abs(A))
+Pause
 If S>1ᴇ⁻9*(1+abs(A))
 Disp "ONLY A FEW GOOD","DIGITS: REPEATED","ROOT"
 Goto 7
