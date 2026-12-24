@@ -1,0 +1,28 @@
+name: Release
+
+# Pushing a tag such as v1.0.0 publishes each calculator file as its own download.
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: python scripts/build.py --check
+      - run: python -m pytest -q
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          find programs -name '*.8xp' -print0 | sort -z | xargs -0 \
+            gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes \
+            --title "PrepMeCalc $GITHUB_REF_NAME" programs.json LICENSE

@@ -1,0 +1,261 @@
+# PrepMeCalc
+
+**Free, open-source TI-84 programs for math class and for SAT and ACT practice.**
+
+[![Build and test](https://github.com/Isaac-Tal/PrepMeCalc/actions/workflows/build.yml/badge.svg)](https://github.com/Isaac-Tal/PrepMeCalc/actions/workflows/build.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Calculator: TI-84 Plus CE](https://img.shields.io/badge/calculator-TI--84%20Plus%20CE-black.svg)
+![Language: TI-BASIC](https://img.shields.io/badge/language-TI--BASIC-green.svg)
+
+PrepMeCalc is a growing collection of small calculator programs, planned to reach 90, plus menus that tie them together. Each one is a real `.8xp` file you copy to your calculator, with readable source code beside it. It is made by Isaac Tal and belongs with PrepMeSAT and PrepMeACT.
+
+> [!IMPORTANT]
+> These are study tools. **Remove them before an official test.** The SAT requires you to remove programs with algebra functionality, and the ACT requires you to remove programs with computer algebra functionality. See [exam rules](docs/EXAM-POLICY.md).
+
+## Features
+
+- Runs as ordinary TI-BASIC: no jailbreak, shell, or Python needed.
+- Shows exact answers, such as `(-3+2√(6))/3`, beside decimals where practical.
+- Handles the awkward cases: no solution, infinitely many solutions, complex roots, impossible input.
+- Leaves your lists L₁ to L₆, Y= equations, and MODE settings alone.
+- Every program works by itself. The menus are optional.
+
+## Get a program
+
+1. Find it in the [program directory](#program-directory) and click its **Download** link.
+2. Connect your calculator and send the file with TI Connect CE.
+3. Press `PRGM`, pick the program, and press `ENTER` twice.
+
+For step-by-step help on Windows and macOS, see the [installation guide](docs/INSTALL.md). To use the menus, install a category's programs with its launcher. To get everything, install all the files with `PREPME`.
+
+## Example
+
+`QUAD` solving 3X²+6X-5=0:
+
+```
+QUADRATIC SOLVER            2 REAL ROOTS                EXACT ROOTS
+AX²+BX+C=0                  X1=                         X1=
+A=3                                 -2.632993162        (-3-2√(6))/3
+B=6                         X2=                         X2=
+C=-5                                 .6329931619        (-3+2√(6))/3
+                            DISCRIMINANT=
+                                              96
+```
+
+## Supported calculators
+
+| Calculator | Support |
+|---|---|
+| TI-84 Plus CE, TI-84 Plus CE Python Edition | Main target |
+| TI-84 Plus, TI-84 Plus Silver Edition (OS 2.55MP) | Programs marked "84 Plus" in the directory. Long exact answers and complex numbers can be cut off on the narrower screen. |
+
+The TI-84 Evo uses a different file format and is not supported.
+
+## Memory
+
+Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 bytes of RAM and a TI-84 Plus about 24,000, so on the older models install only the programs you need.
+
+<!-- memory:start -->
+| Set | Programs ready | Calculator memory |
+|---|---:|---:|
+| Algebra and its launcher | 1 of 15 | 1,879 bytes |
+| Coordinate Geometry and its launcher | 0 of 10 | 0 bytes |
+| Geometry and its launcher | 0 of 13 | 0 bytes |
+| Trigonometry and its launcher | 0 of 7 | 0 bytes |
+| Statistics and its launcher | 0 of 9 | 0 bytes |
+| Probability and its launcher | 0 of 5 | 0 bytes |
+| Percentages, Rates & Financial Math and its launcher | 0 of 12 | 0 bytes |
+| Sequences & Number Theory and its launcher | 0 of 9 | 0 bytes |
+| Advanced Mathematics and its launcher | 0 of 10 | 0 bytes |
+| **Everything, with PREPME** | **1 of 90** | **1,958 bytes** |
+<!-- memory:end -->
+
+## Program directory
+
+This table is generated from the build, so a program gets a download link only after it passes its tests.
+
+<!-- directory:start -->
+### Algebra
+
+Equations, inequalities, fractions, radicals, exponents and polynomials.
+
+| Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
+|---|---|---|---|---|---|---|
+| Quadratic Solver | Real and complex roots, vertex, discriminant and axis of symmetry | `QUAD` | CE, 84 Plus | [QUAD.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/algebra/QUAD.8xp) | [Source](src/algebra/QUAD.bas) | Mathematically Verified |
+| Polynomial Solver | Numerical roots of higher-degree polynomials | `POLYROOT` | CE, 84 Plus | Not yet | Not yet | Planned |
+| System of Equations | 2×2 and 3×3 linear systems | `LINSYS` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Linear Equation Solver | Solve for unknown variables in linear equations | `LINSOLVE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Inequality Solver | Linear and quadratic inequalities | `INEQUAL` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Absolute Value Solver | Absolute value equations and inequalities | `ABSVAL` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Radical Simplifier | Simplify square roots into reduced radical form | `RADICAL` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Fraction Toolkit | Simplification, conversion and arithmetic with fractions | `FRACTION` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Exponent Solver | Solve numerical exponential equations | `EXPSOLVE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Logarithm Toolkit | Change of base and logarithmic calculations | `LOGTOOL` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Proportion Solver | Solve missing values in proportions | `PROPOR` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Function Evaluator | Function evaluation and composition | `FUNCEVAL` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Polynomial Division | Synthetic division and remainder | `POLYDIV` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Factoring Toolkit | Integer factors and quadratic factorization | `FACTOR` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Complex Numbers | Arithmetic, magnitude and conjugates | `COMPLEX` | CE, 84 Plus | Not yet | Not yet | Planned |
+
+### Coordinate Geometry
+
+Points, lines, circles, parabolas and transformations on the plane.
+
+| Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
+|---|---|---|---|---|---|---|
+| Slope Calculator | Slope between two points | `SLOPE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Distance Calculator | Distance between coordinates | `DISTANCE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Midpoint Calculator | Midpoint and missing endpoints | `MIDPOINT` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Line Equation Solver | Point-slope, standard and slope-intercept forms | `LINEEQ` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Parallel & Perpendicular Lines | Slopes and equations of parallel and perpendicular lines | `PARAPERP` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Intersection Finder | Intersection of two lines | `INTERSCT` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Circle Equation Solver | Center, radius and standard form of a circle | `CIRCLEEQ` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Parabola Toolkit | Vertex, intercepts, focus and directrix | `PARABOLA` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Transformation Toolkit | Reflections, rotations, translations and dilations | `TRANSFRM` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Coordinate Area | Polygon area using the shoelace formula | `COORAREA` | CE, 84 Plus | Not yet | Not yet | Planned |
+
+### Geometry
+
+Plane figures, solids, circles, triangles, polygons and angles.
+
+| Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
+|---|---|---|---|---|---|---|
+| 2D Geometry Toolkit | Area, perimeter and missing dimensions of 12 plane shapes | `GEOM2D` | CE, 84 Plus | Not yet | Not yet | Planned |
+| 3D Geometry Toolkit | Volume, lateral and total surface area of 12 solids | `GEOM3D` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Circle Toolkit | Radius, diameter, circumference and area | `CIRCLE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Arc & Sector Solver | Arc length, sector area and central angles | `ARCSECT` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Triangle Solver | Missing sides, angles, area and perimeter | `TRIANGLE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Right Triangle Solver | Pythagorean theorem and trigonometry | `RTTRI` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Special Right Triangles | 30-60-90 and 45-45-90 triangles | `SPECTRI` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Similar Figures | Scale factors, area and volume ratios | `SIMILAR` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Polygon Solver | Interior angles, exterior angles and diagonals | `POLYGON` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Regular Polygon Solver | Apothem, side length, area and perimeter | `REGPOLY` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Angle Solver | Complementary, supplementary and triangle angles | `ANGLES` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Heron's Formula | Triangle area from three sides | `HERON` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Inscribed Angle Solver | Central angles, inscribed angles and intercepted arcs | `INSCRIBE` | CE, 84 Plus | Not yet | Not yet | Planned |
+
+### Trigonometry
+
+Trigonometric functions, triangle laws, radians and graphs.
+
+| Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
+|---|---|---|---|---|---|---|
+| Trigonometry Toolkit | All six trigonometric functions | `TRIGFUNC` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Inverse Trigonometry | Find missing angles | `INVTRIG` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Law of Sines | Law of sines, including ambiguous SSA cases | `LAWSINES` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Law of Cosines | SAS and SSS triangles | `LAWCOS` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Degree & Radian Converter | Degrees, radians and multiples of π | `DEGRAD` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Unit Circle Calculator | Coordinates and trigonometric values on the unit circle | `UNITCIRC` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Trig Graph Analyzer | Amplitude, period, phase shift and vertical shift | `TRIGWAVE` | CE, 84 Plus | Not yet | Not yet | Planned |
+
+### Statistics
+
+Describing data, regression, z-scores and margin of error.
+
+| Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
+|---|---|---|---|---|---|---|
+| Descriptive Statistics | Mean, median, mode and range | `DESCSTAT` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Standard Deviation | Population and sample standard deviation and variance | `STDDEV` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Quartile Calculator | Quartiles, IQR and outlier detection | `QUARTILE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Weighted Average | Weighted means and missing values | `WTDAVG` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Linear Regression | Line of best fit, correlation and predictions | `LINREG` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Exponential Regression | Exponential models and predictions | `EXPREG` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Z-Score Calculator | Standardized scores and normal probabilities | `ZSCORE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Combined Mean | Combine datasets using means and sample sizes | `COMBMEAN` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Margin of Error | Confidence intervals for proportions under appropriate assumptions | `MARGERR` | CE, 84 Plus | Not yet | Not yet | Planned |
+
+### Probability
+
+Events, counting, distributions and two-way tables.
+
+| Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
+|---|---|---|---|---|---|---|
+| Probability Toolkit | Independent, dependent and conditional probability | `PROBTOOL` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Permutations & Combinations | nPr, nCr and factorials | `PERMCOMB` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Binomial Probability | Exact and cumulative binomial probabilities | `BINOMPRB` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Expected Value | Expected outcomes from probability distributions | `EXPVALUE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Two-Way Table Solver | Marginal, joint and conditional frequencies | `TWOWAY` | CE, 84 Plus | Not yet | Not yet | Planned |
+
+### Percentages, Rates & Financial Math
+
+Percentages, interest, growth, motion, work, mixtures and units.
+
+| Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
+|---|---|---|---|---|---|---|
+| Percentage Toolkit | Percentages and reverse percentages | `PERCENT` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Percentage Change | Increase, decrease and successive changes | `PCTCHNG` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Exponential Growth & Decay | Initial value, final value, rate and time | `GROWTH` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Simple Interest | Principal, interest, rate and time | `SIMPLINT` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Compound Interest | Periodic and continuous compounding | `COMPINT` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Doubling & Half-Life | Growth and decay time calculations | `HALFLIFE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Distance, Rate & Time | Solve for any missing variable | `DISTRATE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Combined Work | Multiple workers completing a task | `WORKRATE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Mixture Solver | Concentrations and weighted mixtures | `MIXTURE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Unit Converter | Length, area, volume, mass, temperature and time | `UNITCONV` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Ratio Solver | Equivalent ratios and splitting totals | `RATIO` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Density Solver | Mass, volume and density | `DENSITY` | CE, 84 Plus | Not yet | Not yet | Planned |
+
+### Sequences & Number Theory
+
+Sequences, series, primes, divisors and scientific notation.
+
+| Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
+|---|---|---|---|---|---|---|
+| Arithmetic Sequences | Common difference, nth term and missing terms | `ARITHSEQ` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Geometric Sequences | Common ratio, nth term and missing terms | `GEOSEQ` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Arithmetic Series | Finite arithmetic sums | `ARITHSER` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Geometric Series | Finite and convergent infinite sums | `GEOSER` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Prime Factorization | Prime factors and multiplicities | `PRIMEFAC` | CE, 84 Plus | Not yet | Not yet | Planned |
+| GCF & LCM | Greatest common factor and least common multiple | `GCFLCM` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Divisors Calculator | List, count and sum positive divisors | `DIVISORS` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Remainder Calculator | Quotients and remainders | `REMAINDR` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Scientific Notation | Conversion and arithmetic in scientific notation | `SCINOT` | CE, 84 Plus | Not yet | Not yet | Planned |
+
+### Advanced Mathematics
+
+Matrices, vectors, polar coordinates, calculus and conics.
+
+| Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
+|---|---|---|---|---|---|---|
+| Matrix Toolkit | Multiplication, determinants, inverses and RREF | `MATRIX` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Vector Toolkit | Magnitude, direction, dot product and angle | `VECTOR` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Polar Coordinates | Rectangular and polar conversion | `POLAR` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Binomial Theorem | Expansion coefficients and individual terms | `BINOMTHM` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Numerical Derivatives | Derivative approximations at a point | `DERIV` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Numerical Integration | Definite integral approximations | `INTEGRAL` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Limits | Numerical left- and right-hand estimates | `LIMITS` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Riemann Sums | Left, right, midpoint and trapezoidal approximations | `RIEMANN` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Conic Sections | Ellipse, hyperbola, parabola and circle properties | `CONICS` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Newton's Method | Numerical root approximations | `NEWTON` | CE, 84 Plus | Not yet | Not yet | Planned |
+
+### Launchers
+
+Menus that run the other programs.
+
+| Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
+|---|---|---|---|---|---|---|
+| Algebra Launcher | Menu for Algebra | `ALGEBRA` | CE, 84 Plus | [ALGEBRA.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/ALGEBRA.8xp) | [Source](src/launchers/ALGEBRA.bas) | Mathematically Verified |
+| Coordinate Geometry Launcher | Menu for Coordinate Geometry | `COORD` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Geometry Launcher | Menu for Geometry | `GEOMETRY` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Trigonometry Launcher | Menu for Trigonometry | `TRIG` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Statistics Launcher | Menu for Statistics | `STATS` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Probability Launcher | Menu for Probability | `PROB` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Percentages, Rates & Financial Math Launcher | Menu for Percentages, Rates & Financial Math | `RATES` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Sequences & Number Theory Launcher | Menu for Sequences & Number Theory | `SEQUENCE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Advanced Mathematics Launcher | Menu for Advanced Mathematics | `ADVANCED` | CE, 84 Plus | Not yet | Not yet | Planned |
+| PrepMeCalc Master Launcher | Menu for every installed category | `PREPME` | CE, 84 Plus | [PREPME.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/PREPME.8xp) | [Source](src/launchers/PREPME.bas) | Mathematically Verified |
+<!-- directory:end -->
+
+## Testing status
+
+"Mathematically Verified" means the finished `.8xp` file was run by this project's own TI-BASIC interpreter and gave correct answers. It does not mean the program was tried on a calculator. Only "Emulator Tested" and "Hardware Tested" mean that, and each needs a [dated record](tests/device-tests.json). See [how testing works](docs/TESTING.md) and [progress](PROGRESS.md).
+
+## Contributing
+
+Bug reports, fixes, and calculator test results are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License and credit
+
+Created by **Isaac Tal**. Released under the [MIT License](LICENSE). Build tools are credited in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+PrepMeCalc is not affiliated with or endorsed by Texas Instruments, College Board, or ACT. TI-84 Plus is a trademark of Texas Instruments. SAT is a trademark of College Board. ACT is a trademark of ACT, Inc.

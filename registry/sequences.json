@@ -1,0 +1,106 @@
+{
+  "order": 8,
+  "folder": "sequences",
+  "title": "Sequences & Number Theory",
+  "description": "Sequences, series, primes, divisors and scientific notation.",
+  "launcher": {
+    "id": 98,
+    "file": "SEQUENCE",
+    "menu": "SEQUENCES/NUM",
+    "title": "SEQUENCES & NUM",
+    "version": "1.0.0",
+    "updated": "2026-12-24"
+  },
+  "programs": [
+    {
+      "id": 72,
+      "name": "Arithmetic Sequences",
+      "file": "ARITHSEQ",
+      "menu": "ARITH SEQ",
+      "description": "Common difference, nth term and missing terms",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 73,
+      "name": "Geometric Sequences",
+      "file": "GEOSEQ",
+      "menu": "GEOMETRIC SEQ",
+      "description": "Common ratio, nth term and missing terms",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 74,
+      "name": "Arithmetic Series",
+      "file": "ARITHSER",
+      "menu": "ARITH SERIES",
+      "description": "Finite arithmetic sums",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 75,
+      "name": "Geometric Series",
+      "file": "GEOSER",
+      "menu": "GEOM SERIES",
+      "description": "Finite and convergent infinite sums",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 76,
+      "name": "Prime Factorization",
+      "file": "PRIMEFAC",
+      "menu": "PRIME FACTORS",
+      "description": "Prime factors and multiplicities",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 77,
+      "name": "GCF & LCM",
+      "file": "GCFLCM",
+      "menu": "GCF AND LCM",
+      "description": "Greatest common factor and least common multiple",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 78,
+      "name": "Divisors Calculator",
+      "file": "DIVISORS",
+      "menu": "DIVISORS",
+      "description": "List, count and sum positive divisors",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 79,
+      "name": "Remainder Calculator",
+      "file": "REMAINDR",
+      "menu": "REMAINDERS",
+      "description": "Quotients and remainders",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 80,
+      "name": "Scientific Notation",
+      "file": "SCINOT",
+      "menu": "SCI NOTATION",
+      "description": "Conversion and arithmetic in scientific notation",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    }
+  ]
+}

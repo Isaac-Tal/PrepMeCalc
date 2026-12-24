@@ -1,0 +1,166 @@
+{
+  "order": 1,
+  "folder": "algebra",
+  "title": "Algebra",
+  "description": "Equations, inequalities, fractions, radicals, exponents and polynomials.",
+  "launcher": {
+    "id": 91,
+    "file": "ALGEBRA",
+    "menu": "ALGEBRA",
+    "title": "ALGEBRA",
+    "version": "1.0.0",
+    "updated": "2026-12-24"
+  },
+  "programs": [
+    {
+      "id": 1,
+      "name": "Quadratic Solver",
+      "file": "QUAD",
+      "menu": "QUADRATIC",
+      "description": "Real and complex roots, vertex, discriminant and axis of symmetry",
+      "exam_note": "Solves equations exactly or numerically, including exact radical form",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 2,
+      "name": "Polynomial Solver",
+      "file": "POLYROOT",
+      "menu": "POLY ROOTS",
+      "description": "Numerical roots of higher-degree polynomials",
+      "exam_note": "Solves equations exactly or numerically",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 3,
+      "name": "System of Equations",
+      "file": "LINSYS",
+      "menu": "LINEAR SYSTEMS",
+      "description": "2×2 and 3×3 linear systems",
+      "exam_note": "Solves equations exactly or numerically",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 4,
+      "name": "Linear Equation Solver",
+      "file": "LINSOLVE",
+      "menu": "LINEAR EQN",
+      "description": "Solve for unknown variables in linear equations",
+      "exam_note": "Solves equations exactly or numerically",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 5,
+      "name": "Inequality Solver",
+      "file": "INEQUAL",
+      "menu": "INEQUALITIES",
+      "description": "Linear and quadratic inequalities",
+      "exam_note": "Solves equations exactly or numerically",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 6,
+      "name": "Absolute Value Solver",
+      "file": "ABSVAL",
+      "menu": "ABSOLUTE VALUE",
+      "description": "Absolute value equations and inequalities",
+      "exam_note": "Solves equations exactly or numerically",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 7,
+      "name": "Radical Simplifier",
+      "file": "RADICAL",
+      "menu": "RADICALS",
+      "description": "Simplify square roots into reduced radical form",
+      "exam_note": "Rewrites expressions in exact algebraic form",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 8,
+      "name": "Fraction Toolkit",
+      "file": "FRACTION",
+      "menu": "FRACTIONS",
+      "description": "Simplification, conversion and arithmetic with fractions",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 9,
+      "name": "Exponent Solver",
+      "file": "EXPSOLVE",
+      "menu": "EXPONENTS",
+      "description": "Solve numerical exponential equations",
+      "exam_note": "Solves equations exactly or numerically",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 10,
+      "name": "Logarithm Toolkit",
+      "file": "LOGTOOL",
+      "menu": "LOGARITHMS",
+      "description": "Change of base and logarithmic calculations",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 11,
+      "name": "Proportion Solver",
+      "file": "PROPOR",
+      "menu": "PROPORTIONS",
+      "description": "Solve missing values in proportions",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 12,
+      "name": "Function Evaluator",
+      "file": "FUNCEVAL",
+      "menu": "FUNCTIONS",
+      "description": "Function evaluation and composition",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 13,
+      "name": "Polynomial Division",
+      "file": "POLYDIV",
+      "menu": "POLY DIVISION",
+      "description": "Synthetic division and remainder",
+      "exam_note": "Rewrites expressions in exact algebraic form",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 14,
+      "name": "Factoring Toolkit",
+      "file": "FACTOR",
+      "menu": "FACTORING",
+      "description": "Integer factors and quadratic factorization",
+      "exam_note": "Rewrites expressions in exact algebraic form",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 15,
+      "name": "Complex Numbers",
+      "file": "COMPLEX",
+      "menu": "COMPLEX NUMS",
+      "description": "Arithmetic, magnitude and conjugates",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    }
+  ]
+}

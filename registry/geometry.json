@@ -1,0 +1,146 @@
+{
+  "order": 3,
+  "folder": "geometry",
+  "title": "Geometry",
+  "description": "Plane figures, solids, circles, triangles, polygons and angles.",
+  "launcher": {
+    "id": 93,
+    "file": "GEOMETRY",
+    "menu": "GEOMETRY",
+    "title": "GEOMETRY",
+    "version": "1.0.0",
+    "updated": "2026-12-24"
+  },
+  "programs": [
+    {
+      "id": 26,
+      "name": "2D Geometry Toolkit",
+      "file": "GEOM2D",
+      "menu": "2D SHAPES",
+      "description": "Area, perimeter and missing dimensions of 12 plane shapes",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 27,
+      "name": "3D Geometry Toolkit",
+      "file": "GEOM3D",
+      "menu": "3D SOLIDS",
+      "description": "Volume, lateral and total surface area of 12 solids",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 28,
+      "name": "Circle Toolkit",
+      "file": "CIRCLE",
+      "menu": "CIRCLE",
+      "description": "Radius, diameter, circumference and area",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 29,
+      "name": "Arc & Sector Solver",
+      "file": "ARCSECT",
+      "menu": "ARC AND SECTOR",
+      "description": "Arc length, sector area and central angles",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 30,
+      "name": "Triangle Solver",
+      "file": "TRIANGLE",
+      "menu": "TRIANGLE",
+      "description": "Missing sides, angles, area and perimeter",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 31,
+      "name": "Right Triangle Solver",
+      "file": "RTTRI",
+      "menu": "RIGHT TRIANGLE",
+      "description": "Pythagorean theorem and trigonometry",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 32,
+      "name": "Special Right Triangles",
+      "file": "SPECTRI",
+      "menu": "SPECIAL RIGHT",
+      "description": "30-60-90 and 45-45-90 triangles",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 33,
+      "name": "Similar Figures",
+      "file": "SIMILAR",
+      "menu": "SIMILARITY",
+      "description": "Scale factors, area and volume ratios",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 34,
+      "name": "Polygon Solver",
+      "file": "POLYGON",
+      "menu": "POLYGON ANGLES",
+      "description": "Interior angles, exterior angles and diagonals",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 35,
+      "name": "Regular Polygon Solver",
+      "file": "REGPOLY",
+      "menu": "REGULAR POLY",
+      "description": "Apothem, side length, area and perimeter",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 36,
+      "name": "Angle Solver",
+      "file": "ANGLES",
+      "menu": "ANGLES",
+      "description": "Complementary, supplementary and triangle angles",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 37,
+      "name": "Heron's Formula",
+      "file": "HERON",
+      "menu": "HERON FORMULA",
+      "description": "Triangle area from three sides",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 38,
+      "name": "Inscribed Angle Solver",
+      "file": "INSCRIBE",
+      "menu": "INSCRIBED ANG",
+      "description": "Central angles, inscribed angles and intercepted arcs",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    }
+  ]
+}

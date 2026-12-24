@@ -1,0 +1,106 @@
+{
+  "order": 5,
+  "folder": "statistics",
+  "title": "Statistics",
+  "description": "Describing data, regression, z-scores and margin of error.",
+  "launcher": {
+    "id": 95,
+    "file": "STATS",
+    "menu": "STATISTICS",
+    "title": "STATISTICS",
+    "version": "1.0.0",
+    "updated": "2026-12-24"
+  },
+  "programs": [
+    {
+      "id": 46,
+      "name": "Descriptive Statistics",
+      "file": "DESCSTAT",
+      "menu": "MEAN/MED/MODE",
+      "description": "Mean, median, mode and range",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 47,
+      "name": "Standard Deviation",
+      "file": "STDDEV",
+      "menu": "STD DEVIATION",
+      "description": "Population and sample standard deviation and variance",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 48,
+      "name": "Quartile Calculator",
+      "file": "QUARTILE",
+      "menu": "QUARTILES",
+      "description": "Quartiles, IQR and outlier detection",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 49,
+      "name": "Weighted Average",
+      "file": "WTDAVG",
+      "menu": "WEIGHTED AVG",
+      "description": "Weighted means and missing values",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 54,
+      "name": "Linear Regression",
+      "file": "LINREG",
+      "menu": "LINEAR REG",
+      "description": "Line of best fit, correlation and predictions",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 55,
+      "name": "Exponential Regression",
+      "file": "EXPREG",
+      "menu": "EXPONENT REG",
+      "description": "Exponential models and predictions",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 56,
+      "name": "Z-Score Calculator",
+      "file": "ZSCORE",
+      "menu": "Z-SCORES",
+      "description": "Standardized scores and normal probabilities",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 58,
+      "name": "Combined Mean",
+      "file": "COMBMEAN",
+      "menu": "COMBINED MEAN",
+      "description": "Combine datasets using means and sample sizes",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 59,
+      "name": "Margin of Error",
+      "file": "MARGERR",
+      "menu": "MARGIN OF ERR",
+      "description": "Confidence intervals for proportions under appropriate assumptions",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    }
+  ]
+}

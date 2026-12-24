@@ -1,0 +1,66 @@
+{
+  "order": 6,
+  "folder": "probability",
+  "title": "Probability",
+  "description": "Events, counting, distributions and two-way tables.",
+  "launcher": {
+    "id": 96,
+    "file": "PROB",
+    "menu": "PROBABILITY",
+    "title": "PROBABILITY",
+    "version": "1.0.0",
+    "updated": "2026-12-24"
+  },
+  "programs": [
+    {
+      "id": 50,
+      "name": "Probability Toolkit",
+      "file": "PROBTOOL",
+      "menu": "PROB RULES",
+      "description": "Independent, dependent and conditional probability",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 51,
+      "name": "Permutations & Combinations",
+      "file": "PERMCOMB",
+      "menu": "PERMS/COMBS",
+      "description": "nPr, nCr and factorials",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 52,
+      "name": "Binomial Probability",
+      "file": "BINOMPRB",
+      "menu": "BINOMIAL PROB",
+      "description": "Exact and cumulative binomial probabilities",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 53,
+      "name": "Expected Value",
+      "file": "EXPVALUE",
+      "menu": "EXPECTED VALUE",
+      "description": "Expected outcomes from probability distributions",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 57,
+      "name": "Two-Way Table Solver",
+      "file": "TWOWAY",
+      "menu": "TWO-WAY TABLE",
+      "description": "Marginal, joint and conditional frequencies",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    }
+  ]
+}

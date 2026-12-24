@@ -1,0 +1,136 @@
+{
+  "order": 7,
+  "folder": "rates",
+  "title": "Percentages, Rates & Financial Math",
+  "description": "Percentages, interest, growth, motion, work, mixtures and units.",
+  "launcher": {
+    "id": 97,
+    "file": "RATES",
+    "menu": "PERCENT/RATES",
+    "title": "PERCENTS & RATES",
+    "version": "1.0.0",
+    "updated": "2026-12-24"
+  },
+  "programs": [
+    {
+      "id": 60,
+      "name": "Percentage Toolkit",
+      "file": "PERCENT",
+      "menu": "PERCENTAGES",
+      "description": "Percentages and reverse percentages",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 61,
+      "name": "Percentage Change",
+      "file": "PCTCHNG",
+      "menu": "PERCENT CHANGE",
+      "description": "Increase, decrease and successive changes",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 62,
+      "name": "Exponential Growth & Decay",
+      "file": "GROWTH",
+      "menu": "GROWTH/DECAY",
+      "description": "Initial value, final value, rate and time",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 63,
+      "name": "Simple Interest",
+      "file": "SIMPLINT",
+      "menu": "SIMPLE INT",
+      "description": "Principal, interest, rate and time",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 64,
+      "name": "Compound Interest",
+      "file": "COMPINT",
+      "menu": "COMPOUND INT",
+      "description": "Periodic and continuous compounding",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 65,
+      "name": "Doubling & Half-Life",
+      "file": "HALFLIFE",
+      "menu": "DOUBLE/HALF",
+      "description": "Growth and decay time calculations",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 66,
+      "name": "Distance, Rate & Time",
+      "file": "DISTRATE",
+      "menu": "DIST/RATE/TIME",
+      "description": "Solve for any missing variable",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 67,
+      "name": "Combined Work",
+      "file": "WORKRATE",
+      "menu": "COMBINED WORK",
+      "description": "Multiple workers completing a task",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 68,
+      "name": "Mixture Solver",
+      "file": "MIXTURE",
+      "menu": "MIXTURES",
+      "description": "Concentrations and weighted mixtures",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 69,
+      "name": "Unit Converter",
+      "file": "UNITCONV",
+      "menu": "UNIT CONVERT",
+      "description": "Length, area, volume, mass, temperature and time",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 70,
+      "name": "Ratio Solver",
+      "file": "RATIO",
+      "menu": "RATIOS",
+      "description": "Equivalent ratios and splitting totals",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 71,
+      "name": "Density Solver",
+      "file": "DENSITY",
+      "menu": "DENSITY",
+      "description": "Mass, volume and density",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    }
+  ]
+}

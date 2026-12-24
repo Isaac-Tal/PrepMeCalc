@@ -1,0 +1,116 @@
+{
+  "order": 9,
+  "folder": "advanced",
+  "title": "Advanced Mathematics",
+  "description": "Matrices, vectors, polar coordinates, calculus and conics.",
+  "launcher": {
+    "id": 99,
+    "file": "ADVANCED",
+    "menu": "ADVANCED MATH",
+    "title": "ADVANCED MATH",
+    "version": "1.0.0",
+    "updated": "2026-12-24"
+  },
+  "programs": [
+    {
+      "id": 81,
+      "name": "Matrix Toolkit",
+      "file": "MATRIX",
+      "menu": "MATRICES",
+      "description": "Multiplication, determinants, inverses and RREF",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 82,
+      "name": "Vector Toolkit",
+      "file": "VECTOR",
+      "menu": "VECTORS",
+      "description": "Magnitude, direction, dot product and angle",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 83,
+      "name": "Polar Coordinates",
+      "file": "POLAR",
+      "menu": "POLAR COORDS",
+      "description": "Rectangular and polar conversion",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 84,
+      "name": "Binomial Theorem",
+      "file": "BINOMTHM",
+      "menu": "BINOMIAL THM",
+      "description": "Expansion coefficients and individual terms",
+      "exam_note": "Rewrites expressions in exact algebraic form",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 85,
+      "name": "Numerical Derivatives",
+      "file": "DERIV",
+      "menu": "DERIVATIVES",
+      "description": "Derivative approximations at a point",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 86,
+      "name": "Numerical Integration",
+      "file": "INTEGRAL",
+      "menu": "INTEGRALS",
+      "description": "Definite integral approximations",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 87,
+      "name": "Limits",
+      "file": "LIMITS",
+      "menu": "LIMITS",
+      "description": "Numerical left- and right-hand estimates",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 88,
+      "name": "Riemann Sums",
+      "file": "RIEMANN",
+      "menu": "RIEMANN SUMS",
+      "description": "Left, right, midpoint and trapezoidal approximations",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 89,
+      "name": "Conic Sections",
+      "file": "CONICS",
+      "menu": "CONICS",
+      "description": "Ellipse, hyperbola, parabola and circle properties",
+      "exam_note": "Produces equations of lines or curves",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 90,
+      "name": "Newton's Method",
+      "file": "NEWTON",
+      "menu": "NEWTON METHOD",
+      "description": "Numerical root approximations",
+      "exam_note": "Solves equations exactly or numerically",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    }
+  ]
+}

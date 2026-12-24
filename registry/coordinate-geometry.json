@@ -1,0 +1,116 @@
+{
+  "order": 2,
+  "folder": "coordinate-geometry",
+  "title": "Coordinate Geometry",
+  "description": "Points, lines, circles, parabolas and transformations on the plane.",
+  "launcher": {
+    "id": 92,
+    "file": "COORD",
+    "menu": "COORD GEOMETRY",
+    "title": "COORD GEOMETRY",
+    "version": "1.0.0",
+    "updated": "2026-12-24"
+  },
+  "programs": [
+    {
+      "id": 16,
+      "name": "Slope Calculator",
+      "file": "SLOPE",
+      "menu": "SLOPE",
+      "description": "Slope between two points",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 17,
+      "name": "Distance Calculator",
+      "file": "DISTANCE",
+      "menu": "DISTANCE",
+      "description": "Distance between coordinates",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 18,
+      "name": "Midpoint Calculator",
+      "file": "MIDPOINT",
+      "menu": "MIDPOINT",
+      "description": "Midpoint and missing endpoints",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 19,
+      "name": "Line Equation Solver",
+      "file": "LINEEQ",
+      "menu": "LINE EQUATION",
+      "description": "Point-slope, standard and slope-intercept forms",
+      "exam_note": "Produces equations of lines or curves",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 20,
+      "name": "Parallel & Perpendicular Lines",
+      "file": "PARAPERP",
+      "menu": "PARALLEL/PERP",
+      "description": "Slopes and equations of parallel and perpendicular lines",
+      "exam_note": "Produces equations of lines or curves",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 21,
+      "name": "Intersection Finder",
+      "file": "INTERSCT",
+      "menu": "INTERSECTION",
+      "description": "Intersection of two lines",
+      "exam_note": "Solves equations exactly or numerically",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 22,
+      "name": "Circle Equation Solver",
+      "file": "CIRCLEEQ",
+      "menu": "CIRCLE EQN",
+      "description": "Center, radius and standard form of a circle",
+      "exam_note": "Produces equations of lines or curves",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 23,
+      "name": "Parabola Toolkit",
+      "file": "PARABOLA",
+      "menu": "PARABOLA",
+      "description": "Vertex, intercepts, focus and directrix",
+      "exam_note": "Produces equations of lines or curves",
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 24,
+      "name": "Transformation Toolkit",
+      "file": "TRANSFRM",
+      "menu": "TRANSFORMS",
+      "description": "Reflections, rotations, translations and dilations",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 25,
+      "name": "Coordinate Area",
+      "file": "COORAREA",
+      "menu": "POLYGON AREA",
+      "description": "Polygon area using the shoelace formula",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    }
+  ]
+}

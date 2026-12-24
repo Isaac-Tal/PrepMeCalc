@@ -1,0 +1,86 @@
+{
+  "order": 4,
+  "folder": "trigonometry",
+  "title": "Trigonometry",
+  "description": "Trigonometric functions, triangle laws, radians and graphs.",
+  "launcher": {
+    "id": 94,
+    "file": "TRIG",
+    "menu": "TRIGONOMETRY",
+    "title": "TRIGONOMETRY",
+    "version": "1.0.0",
+    "updated": "2026-12-24"
+  },
+  "programs": [
+    {
+      "id": 39,
+      "name": "Trigonometry Toolkit",
+      "file": "TRIGFUNC",
+      "menu": "SIX TRIG FUNCS",
+      "description": "All six trigonometric functions",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 40,
+      "name": "Inverse Trigonometry",
+      "file": "INVTRIG",
+      "menu": "INVERSE TRIG",
+      "description": "Find missing angles",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 41,
+      "name": "Law of Sines",
+      "file": "LAWSINES",
+      "menu": "LAW OF SINES",
+      "description": "Law of sines, including ambiguous SSA cases",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 42,
+      "name": "Law of Cosines",
+      "file": "LAWCOS",
+      "menu": "LAW OF COSINES",
+      "description": "SAS and SSS triangles",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 43,
+      "name": "Degree & Radian Converter",
+      "file": "DEGRAD",
+      "menu": "DEG TO RAD",
+      "description": "Degrees, radians and multiples of π",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 44,
+      "name": "Unit Circle Calculator",
+      "file": "UNITCIRC",
+      "menu": "UNIT CIRCLE",
+      "description": "Coordinates and trigonometric values on the unit circle",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": 45,
+      "name": "Trig Graph Analyzer",
+      "file": "TRIGWAVE",
+      "menu": "TRIG GRAPHS",
+      "description": "Amplitude, period, phase shift and vertical shift",
+      "exam_note": null,
+      "version": "1.0.0",
+      "updated": "2026-12-24"
+    }
+  ]
+}
