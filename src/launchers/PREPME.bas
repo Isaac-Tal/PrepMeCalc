@@ -3,12 +3,15 @@
 // Copyright (c) 2026 Isaac Tal. MIT License.
 
 Lbl P1
-Menu("PREPMECALC","ALGEBRA",01,"TRIGONOMETRY",02,"QUIT",ZZ)
+Menu("PREPMECALC","ALGEBRA",01,"TRIGONOMETRY",02,"STATISTICS",03,"QUIT",ZZ)
 Lbl 01
 prgmALGEBRA
 Goto P1
 Lbl 02
 prgmTRIG
+Goto P1
+Lbl 03
+prgmSTATS
 Goto P1
 
 Lbl ZZ

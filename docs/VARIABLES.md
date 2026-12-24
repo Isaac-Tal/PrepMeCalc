@@ -14,6 +14,16 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | `DEGRAD` | D, K, R, X |
 | `UNITCIRC` | C, D, J, M, R, S, Str6, Str7, T, W, X |
 | `TRIGWAVE` | A, B, C, D, F, G, H, P, T, W, ʟPM |
+| `DESCSTAT` | C, I, K, M, N, S, T, ʟPMF, ʟPMM, ʟPMX |
+| `STDDEV` | M, N, S, T, ʟPMF, ʟPMX |
+| `QUARTILE` | C, H, I, K, L, Q, R, T, statistics variables, ʟPMF, ʟPMO, ʟPMX |
+| `WTDAVG` | D, E, J, P, S, T, V, ʟPM, ʟPMW, ʟPMX |
+| `LINREG` | A, B, C, G, H, J, K, L, M, N, S, T, X, Y, ʟPMX, ʟPMY |
+| `EXPREG` | C, D, E, G, H, J, K, L, M, N, S, T, X, Y, ʟPMX, ʟPMY |
+| `ZSCORE` | J, M, S, X, Y, Z, ʟPM |
+| `COMBMEAN` | A, B, C, D, J, M, N, ʟPMN, ʟPMX |
+| `MARGERR` | C, E, H, J, L, N, P, X, Z, ʟPM |
 | `ALGEBRA` | Nothing itself; the programs it runs do |
 | `TRIG` | Nothing itself; the programs it runs do |
+| `STATS` | Nothing itself; the programs it runs do |
 | `PREPME` | Nothing itself; the programs it runs do |

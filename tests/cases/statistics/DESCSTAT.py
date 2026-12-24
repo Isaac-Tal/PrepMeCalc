@@ -1,0 +1,37 @@
+"""Descriptive Statistics. Expected values were worked out by hand."""
+from ti.harness import Case
+
+L, F = "DATA LIST", "FREQ TABLE"
+CASES = [
+    Case("one mode", [L, "{3,7,7,2,11}"], {"MEAN=": 6, "MEDIAN=": 7, "MODE=": 7, "RANGE=": 9, "MIN=": 2, "MAX=": 11,
+         "SUM=": 30, "COUNT=": 5}, hides=["EXACT", "NO MODE", "MODES"]),
+    Case("even count and fraction mean", [L, "{1,2,2,5,8,9}"],
+         {"MEAN=": 4.5, "MEDIAN=": 3.5, "MODE=": 2, "EXACT MEAN=": "9/2"}),
+    Case("repeating decimal mean", [L, "{1,1,3}"], {"MEAN=": 5 / 3, "MEDIAN=": 1, "EXACT MEAN=": "5/3"}),
+    Case("two modes", [L, "{4,1,4,9,1,6}"], {"MODES=": (1, 4), "MEAN=": 25 / 6, "MEDIAN=": 4},
+         hides=["MODE=", "NO MODE"]),
+    Case("frequency table", [F, "{0,1,2,3}", "{4,6,3,2}"], {"MEAN=": 18 / 15, "MEDIAN=": 1, "MODE=": 1, "SUM=": 18,
+         "COUNT=": 15, "RANGE=": 3, "EXACT MEAN=": "6/5"}),
+    Case("table with unsorted and repeated values", [F, "{5,2,5}", "{2,3,2}"],
+         {"MODE=": 5, "MEAN=": 26 / 7, "MEDIAN=": 5, "COUNT=": 7}),
+    Case("negatives and decimals", [L, "{-1.5,2.5,-4,0}"], {"MEAN=": -0.75, "MEDIAN=": -0.75, "RANGE=": 6.5,
+         "MIN=": -4, "SUM=": -3}, ["NO MODE"], ["EXACT"]),
+    Case("reads L1", [L, "L₁"], {"MEAN=": 8, "MEDIAN=": 8, "COUNT=": 3}, ["NO MODE"]),
+    Case("zero frequencies are left out", [F, "{1,2,50}", "{3,1,0}"],
+         {"MAX=": 2, "RANGE=": 1, "MODE=": 1, "COUNT=": 4}, kind="edge"),
+    Case("single value", [L, "{5}"], {"MEAN=": 5, "MEDIAN=": 5, "MODE=": 5, "RANGE=": 0}, kind="edge"),
+    Case("all the same", [L, "{4,4,4}"], {"MODE=": 4, "RANGE=": 0}, hides=["NO MODE"], kind="edge"),
+    Case("everything appears twice", [L, "{1,1,2,2}"], {"MEAN=": 1.5}, ["NO MODE"], kind="edge"),
+    Case("values that differ in the 12th digit", [L, "{1.00000000001,1,1}"], {"MODE=": 1, "RANGE=": 1e-11},
+         kind="edge"),
+    Case("different lengths", [F, "{1,2,3}", "{1,2}"], shows=["LISTS NEED THE"], kind="invalid"),
+    Case("negative frequency", [F, "{1,2}", "{1,-2}"], shows=["FREQ MUST BE"], kind="invalid"),
+    Case("fraction frequency", [F, "{1,2}", "{1,.5}"], shows=["FREQ MUST BE"], kind="invalid"),
+    Case("all frequencies zero", [F, "{1,2}", "{0,0}"], shows=["FREQ MUST BE"], kind="invalid"),
+    Case("huge frequency", [F, "{1,2}", "{1,10000}"], shows=["FREQ MUST BE"], kind="invalid"),
+    Case("complex frequency", [F, "{1,2}", "{1,2𝑖}"], shows=["FREQ MUST BE"], kind="invalid"),
+    Case("complex data", [L, "{1,2𝑖}"], shows=["USE REAL NUMBERS"], kind="invalid"),
+    Case("huge data", [L, "{1,1ᴇ60}"], shows=["USE REAL NUMBERS"], kind="invalid"),
+    Case("run again", [L, "{1,2,2}", "AGAIN", F, "{6}", "{2}", "MAIN MENU"], {"MODE=": [2, 6]}),
+    Case("leave from the first menu", [L, "{1,2,2}", "AGAIN", "MAIN MENU"], {"MODE=": 2}),
+]
