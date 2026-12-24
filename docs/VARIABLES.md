@@ -7,6 +7,16 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | Program | Overwrites |
 |---|---|
 | `QUAD` | A, B, C, D, G, H, I, J, K, L, M, N, P, Q, R, S, Str6, Str7, Str8, Str9, T, X, Y, ʟPM |
+| `SLOPE` | A, B, C, D, J, K, R, S, ʟPM |
+| `DISTANCE` | A, B, C, D, E, G, I, J, K, L, N, S, Str6, Str7, T, ʟPM |
+| `MIDPOINT` | A, B, C, D, T, X, Y, ʟPM |
+| `LINEEQ` | A, B, C, D, E, F, G, I, J, K, L, P, Q, R, Str6, Str7, T, V, W, ʟPM, ʟPMF, ʟPMG |
+| `PARAPERP` | A, B, C, D, E, F, G, I, J, K, L, P, Q, R, Str6, Str7, T, V, W, ʟPM, ʟPMF, ʟPMG |
+| `INTERSCT` | E, F, J, K, P, Q, R, S, T, U, W, ʟPM |
+| `CIRCLEEQ` | A, B, C, D, E, F, G, H, I, J, K, L, N, R, S, Str6, Str7, ʟPM, ʟPMF |
+| `PARABOLA` | A, B, C, D, E, F, H, K, T, W, X, Y, ʟPM |
+| `TRANSFRM` | C, D, E, F, G, H, K, P, Q, R, S, W, X, Y, Z, ʟPM |
+| `COORAREA` | A, B, C, D, E, F, G, I, J, N, P, S, T, X, Y, ʟPM, ʟPMX, ʟPMY |
 | `TRIGFUNC` | C, D, J, M, N, S, Str6, Str7, Str8, T, X |
 | `INVTRIG` | F, P, Str6, T, X, Y, Z |
 | `LAWSINES` | A, B, C, D, E, F, I, K, N, S, ʟPM |
@@ -29,6 +39,7 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | `COMBMEAN` | A, B, C, D, J, M, N, ʟPMN, ʟPMX |
 | `MARGERR` | C, E, H, J, L, N, P, X, Z, ʟPM |
 | `ALGEBRA` | Nothing itself; the programs it runs do |
+| `COORD` | Nothing itself; the programs it runs do |
 | `TRIG` | Nothing itself; the programs it runs do |
 | `STATS` | Nothing itself; the programs it runs do |
 | `PROB` | Nothing itself; the programs it runs do |
