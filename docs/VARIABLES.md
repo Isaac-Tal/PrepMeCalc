@@ -7,5 +7,19 @@ TI-BASIC has no private variables, so programs reuse the letters A to Z. They ne
 | Program | Overwrites |
 |---|---|
 | `QUAD` | A, B, C, D, G, H, I, J, K, L, M, N, P, Q, R, S, Str6, Str7, Str8, Str9, T, X, Y, ʟPM |
+| `GEOM2D` | A, B, C, D, F, G, H, K, M, N, P, S, Str8, Str9, U, V, X, Z, ʟPM |
+| `GEOM3D` | A, B, C, E, H, I, J, K, L, N, P, Q, Str9, T, V, Z, ʟPM |
+| `CIRCLE` | E, I, M, R, X, ʟPM |
+| `ARCSECT` | E, I, J, K, L, M, R, T, U, ʟPM |
+| `TRIANGLE` | A, B, C, K, M, N, P, U, V, W, X, Y, ʟPM |
+| `RTTRI` | A, B, C, I, L, M, N, S, Str6, T, U, V, ʟPM |
+| `SPECTRI` | A, B, C, E, I, J, M, S, Str9, X, ʟPM |
+| `SIMILAR` | A, B, K, M, Q, R, X, ʟPM |
+| `POLYGON` | E, J, M, N, X |
+| `REGPOLY` | E, H, K, M, N, S, T, X |
+| `ANGLES` | A, B, C, T, X, ʟPM |
+| `HERON` | A, B, C, D, I, K, L, N, P, Q, S, Str6, T, ʟPM |
+| `INSCRIBE` | A, B, M, ʟPM |
 | `ALGEBRA` | Nothing itself; the programs it runs do |
+| `GEOMETRY` | Nothing itself; the programs it runs do |
 | `PREPME` | Nothing itself; the programs it runs do |

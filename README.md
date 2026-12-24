@@ -60,14 +60,14 @@ Programs must be in RAM to run from a menu. A TI-84 Plus CE has about 154,000 by
 |---|---:|---:|
 | Algebra and its launcher | 1 of 15 | 1,879 bytes |
 | Coordinate Geometry and its launcher | 0 of 10 | 0 bytes |
-| Geometry and its launcher | 0 of 13 | 0 bytes |
+| Geometry and its launcher | 13 of 13 | 15,204 bytes |
 | Trigonometry and its launcher | 0 of 7 | 0 bytes |
 | Statistics and its launcher | 0 of 9 | 0 bytes |
 | Probability and its launcher | 0 of 5 | 0 bytes |
 | Percentages, Rates & Financial Math and its launcher | 0 of 12 | 0 bytes |
 | Sequences & Number Theory and its launcher | 0 of 9 | 0 bytes |
 | Advanced Mathematics and its launcher | 0 of 10 | 0 bytes |
-| **Everything, with PREPME** | **1 of 90** | **1,958 bytes** |
+| **Everything, with PREPME** | **14 of 90** | **17,194 bytes** |
 <!-- memory:end -->
 
 ## Program directory
@@ -120,19 +120,19 @@ Plane figures, solids, circles, triangles, polygons and angles.
 
 | Program | Description | Calculator Filename | Compatibility | Download | Source Code | Status |
 |---|---|---|---|---|---|---|
-| 2D Geometry Toolkit | Area, perimeter and missing dimensions of 12 plane shapes | `GEOM2D` | CE, 84 Plus | Not yet | Not yet | Planned |
-| 3D Geometry Toolkit | Volume, lateral and total surface area of 12 solids | `GEOM3D` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Circle Toolkit | Radius, diameter, circumference and area | `CIRCLE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Arc & Sector Solver | Arc length, sector area and central angles | `ARCSECT` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Triangle Solver | Missing sides, angles, area and perimeter | `TRIANGLE` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Right Triangle Solver | Pythagorean theorem and trigonometry | `RTTRI` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Special Right Triangles | 30-60-90 and 45-45-90 triangles | `SPECTRI` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Similar Figures | Scale factors, area and volume ratios | `SIMILAR` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Polygon Solver | Interior angles, exterior angles and diagonals | `POLYGON` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Regular Polygon Solver | Apothem, side length, area and perimeter | `REGPOLY` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Angle Solver | Complementary, supplementary and triangle angles | `ANGLES` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Heron's Formula | Triangle area from three sides | `HERON` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Inscribed Angle Solver | Central angles, inscribed angles and intercepted arcs | `INSCRIBE` | CE, 84 Plus | Not yet | Not yet | Planned |
+| 2D Geometry Toolkit | Area, perimeter and missing dimensions of 12 plane shapes | `GEOM2D` | CE, 84 Plus | [GEOM2D.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/GEOM2D.8xp) | [Source](src/geometry/GEOM2D.bas) | Mathematically Verified |
+| 3D Geometry Toolkit | Volume, lateral and total surface area of 12 solids | `GEOM3D` | CE, 84 Plus | [GEOM3D.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/GEOM3D.8xp) | [Source](src/geometry/GEOM3D.bas) | Mathematically Verified |
+| Circle Toolkit | Radius, diameter, circumference and area | `CIRCLE` | CE, 84 Plus | [CIRCLE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/CIRCLE.8xp) | [Source](src/geometry/CIRCLE.bas) | Mathematically Verified |
+| Arc & Sector Solver | Arc length, sector area and central angles | `ARCSECT` | CE, 84 Plus | [ARCSECT.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/ARCSECT.8xp) | [Source](src/geometry/ARCSECT.bas) | Mathematically Verified |
+| Triangle Solver | Missing sides, angles, area and perimeter | `TRIANGLE` | CE, 84 Plus | [TRIANGLE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/TRIANGLE.8xp) | [Source](src/geometry/TRIANGLE.bas) | Mathematically Verified |
+| Right Triangle Solver | Pythagorean theorem and trigonometry | `RTTRI` | CE, 84 Plus | [RTTRI.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/RTTRI.8xp) | [Source](src/geometry/RTTRI.bas) | Mathematically Verified |
+| Special Right Triangles | 30-60-90 and 45-45-90 triangles | `SPECTRI` | CE, 84 Plus | [SPECTRI.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/SPECTRI.8xp) | [Source](src/geometry/SPECTRI.bas) | Mathematically Verified |
+| Similar Figures | Scale factors, area and volume ratios | `SIMILAR` | CE, 84 Plus | [SIMILAR.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/SIMILAR.8xp) | [Source](src/geometry/SIMILAR.bas) | Mathematically Verified |
+| Polygon Solver | Interior angles, exterior angles and diagonals | `POLYGON` | CE, 84 Plus | [POLYGON.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/POLYGON.8xp) | [Source](src/geometry/POLYGON.bas) | Mathematically Verified |
+| Regular Polygon Solver | Apothem, side length, area and perimeter | `REGPOLY` | CE, 84 Plus | [REGPOLY.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/REGPOLY.8xp) | [Source](src/geometry/REGPOLY.bas) | Mathematically Verified |
+| Angle Solver | Complementary, supplementary and triangle angles | `ANGLES` | CE, 84 Plus | [ANGLES.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/ANGLES.8xp) | [Source](src/geometry/ANGLES.bas) | Mathematically Verified |
+| Heron's Formula | Triangle area from three sides | `HERON` | CE, 84 Plus | [HERON.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/HERON.8xp) | [Source](src/geometry/HERON.bas) | Mathematically Verified |
+| Inscribed Angle Solver | Central angles, inscribed angles and intercepted arcs | `INSCRIBE` | CE, 84 Plus | [INSCRIBE.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/geometry/INSCRIBE.8xp) | [Source](src/geometry/INSCRIBE.bas) | Mathematically Verified |
 
 ### Trigonometry
 
@@ -236,7 +236,7 @@ Menus that run the other programs.
 |---|---|---|---|---|---|---|
 | Algebra Launcher | Menu for Algebra | `ALGEBRA` | CE, 84 Plus | [ALGEBRA.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/ALGEBRA.8xp) | [Source](src/launchers/ALGEBRA.bas) | Mathematically Verified |
 | Coordinate Geometry Launcher | Menu for Coordinate Geometry | `COORD` | CE, 84 Plus | Not yet | Not yet | Planned |
-| Geometry Launcher | Menu for Geometry | `GEOMETRY` | CE, 84 Plus | Not yet | Not yet | Planned |
+| Geometry Launcher | Menu for Geometry | `GEOMETRY` | CE, 84 Plus | [GEOMETRY.8xp](https://github.com/Isaac-Tal/PrepMeCalc/raw/main/programs/launchers/GEOMETRY.8xp) | [Source](src/launchers/GEOMETRY.bas) | Mathematically Verified |
 | Trigonometry Launcher | Menu for Trigonometry | `TRIG` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Statistics Launcher | Menu for Statistics | `STATS` | CE, 84 Plus | Not yet | Not yet | Planned |
 | Probability Launcher | Menu for Probability | `PROB` | CE, 84 Plus | Not yet | Not yet | Planned |
