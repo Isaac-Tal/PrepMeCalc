@@ -71,3 +71,7 @@ These come from references, not from a device. Check them first when hardware is
 - Scrolling a long list shown with `Pause`.
 - `imag(` on a list of real numbers, and `mean(` and `median(` with a frequency list.
 - The `%` sign in program text.
+- How long `PRIMEFAC` takes on 9999999967, its slowest case.
+- `DIVISORS` on 73513440, which scrolls a list of 768 divisors.
+- `SCINOT` adding 1,900 and 1,⁻900: `10^(⁻1800)` must give 0, not an error.
+- `GEOM2D` uses a string variable as a prompt (`Input Str8,A`). Try it on a TI-84 Plus too.
