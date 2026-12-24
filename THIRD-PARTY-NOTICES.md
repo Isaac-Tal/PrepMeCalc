@@ -9,3 +9,11 @@ The calculator programs contain no third-party code. The build uses these packag
 | [pytest-xdist](https://github.com/pytest-dev/pytest-xdist) | Running tests in parallel | MIT |
 
 Descriptions of TI-BASIC behavior were checked against [TI-Basic Developer](https://tibasicdev.github.io/) and Texas Instruments' published guides. No text or code was copied.
+
+## Website
+
+The files in `site/` are built with these packages, which are downloaded by npm and included in the published site:
+
+- [three.js](https://threejs.org), MIT License
+- [Mona Sans](https://github.com/github/mona-sans), SIL Open Font License 1.1
+- [STIX Two](https://github.com/stipub/stixfonts), SIL Open Font License 1.1

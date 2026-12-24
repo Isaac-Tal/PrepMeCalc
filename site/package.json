@@ -1,0 +1,16 @@
+{
+  "name": "prepmecalc-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve"
+  },
+  "dependencies": {
+    "@fontsource-variable/mona-sans": "5.3.1",
+    "@fontsource/stix-two-text": "5.3.1",
+    "esbuild": "0.28.2",
+    "opentype.js": "2.0.2",
+    "three": "0.188.0"
+  }
+}
